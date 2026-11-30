@@ -28,7 +28,7 @@ Primero se realizaron en SOLIDWORKS los diseños de cada una de las caras que fo
 
 Después, el archivo DXF se convirtió a PDF utilizando el convertidor , para tener un archivo compatible con el programa utilizado para mandar el diseño a la cortadora láser el cual fue Glowforge. Antes de realizar el corte se revisó que las medidas, las líneas y la escala fueran correctas para evitar errores al momento de fabricar las piezas.
 
-![conversor](assets/img/04-cubo/Conversor.png)
+![conversor](assets/img/Conversorcubo.png)
 
 <p align="center"><em>Figura 3. Convertidor de arhivos .</em></p>
 
