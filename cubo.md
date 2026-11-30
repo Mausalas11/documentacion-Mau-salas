@@ -22,7 +22,7 @@ Primero se realizaron en SOLIDWORKS los diseños de cada una de las caras que fo
 
 <p align="center"><em>Figura 1. Modelado de las Tapas (se cortaron 2 iguales).</em></p>
 
-![Lados Cubo](assets/img/04-cubo/lados.png)
+![Lados Cubo](assets/img/lados modelados.png)
 
 <p align="center"><em>Figura 2. Modelado de los Lados (se cortaron 4 iguales).</em></p>
 
