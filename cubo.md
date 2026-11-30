@@ -12,6 +12,12 @@ En esta práctica se utilizó el programa de SOLIDWORKS para realizar el modelad
 
 Primero se realizaron en SOLIDWORKS los diseños de cada una de las caras que formarían el cubo, considerando sus medidas y la manera en la que las piezas se unirían entre sí. Una vez terminado el diseño, fue necesario preparar el archivo para poder utilizarlo en el equipo de corte. Para esto, el diseño se exportó en formato DXF, ya que este formato permite conservar las líneas y dimensiones necesarias para realizar el corte.
 
+| Material y herramienta | Uso |
+|---|---|
+| MDF | Material usado para el cubo |
+| Láser | Máquina para cortar el MDF |
+| Computadora | Diseñar el cubo en SolidWorks |
+
 ![Tapa Cubo](assets/img/04-cubo/tapa.png)
 
 <p align="center"><em>Figura 1. Modelado de las Tapas (se cortaron 2 iguales).</em></p>
