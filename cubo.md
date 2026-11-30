@@ -38,7 +38,7 @@ Finalmente, el archivo se mandó al equipo de corte láser, donde se configuraro
 
 <p align="center"><em>Figura 4. Glowforge .</em></p>
 
-![conversor](assets/img/04-cubo/cubo.png)
+![conversor](assets/img/cubo madera.jpeg)
 
 <p align="center"><em>Figura 5. Resultado del cubo ensamblado .</em></p>
 
