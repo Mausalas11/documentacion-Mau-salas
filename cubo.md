@@ -47,6 +47,6 @@ Esta práctica permitió conocer de manera más completa el proceso que existe d
 
 ## Más evidencias del corte laser
 
-![Cortadora](assets/img/glowforce.png)
+![Cortadora](assets/img/cortelaser.mp4)
 
 <p align="center"><em>Figura 5. evidencia .</em></p>
