@@ -34,7 +34,7 @@ Después, el archivo DXF se convirtió a PDF utilizando el convertidor , para te
 
 Finalmente, el archivo se mandó al equipo de corte láser, donde se configuraron los parámetros necesarios los cuales fueron la velocidad a 125 y la potencia a 80 para que fuera más preciso. La máquina realizó el corte de cada una de las piezas sobre la madera MDF siguiendo el diseño realizado previamente en SOLIDWORKS. Después de obtener todas las piezas, estas se ensamblaron para formar el cubo.
 
-![conversor](assets/img/04-cubo/glowforce.png)
+![conversor](assets/img/glowforce.png)
 
 <p align="center"><em>Figura 4. Glowforge .</em></p>
 
