@@ -18,7 +18,7 @@ Primero se realizaron en SOLIDWORKS los diseños de cada una de las caras que fo
 | Láser | Máquina para cortar el MDF |
 | Computadora | Diseñar el cubo en SolidWorks |
 
-![Tapa Cubo](assets/img/04-cubo/tapa.png)
+![Tapa Cubo](assets/img/tapa.png)
 
 <p align="center"><em>Figura 1. Modelado de las Tapas (se cortaron 2 iguales).</em></p>
 
