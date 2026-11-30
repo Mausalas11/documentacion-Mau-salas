@@ -12,11 +12,6 @@ En esta práctica se utilizó el programa de SOLIDWORKS para realizar el modelad
 
 Primero se realizaron en SOLIDWORKS los diseños de cada una de las caras que formarían el cubo, considerando sus medidas y la manera en la que las piezas se unirían entre sí. Una vez terminado el diseño, fue necesario preparar el archivo para poder utilizarlo en el equipo de corte. Para esto, el diseño se exportó en formato DXF, ya que este formato permite conservar las líneas y dimensiones necesarias para realizar el corte.
 
-| Material y herramienta | Uso |
-|---|---|
-| MDF | Material usado para el cubo |
-| Láser | Máquina para cortar el MDF |
-| Computadora | Diseñar el cubo en SolidWorks |
 
 ![Tapa Cubo](assets/img/tapa.png)
 
@@ -37,6 +32,12 @@ Finalmente, el archivo se mandó al equipo de corte láser, donde se configuraro
 ![conversor](assets/img/glowforce.png)
 
 <p align="center"><em>Figura 4. Glowforge .</em></p>
+
+| Material y herramienta | Uso |
+|---|---|
+| MDF | Material usado para el cubo |
+| Láser | Máquina para cortar el MDF |
+| Computadora | Diseñar el cubo en SolidWorks |
 
 ![conversor](assets/img/cubo madera.jpeg)
 
