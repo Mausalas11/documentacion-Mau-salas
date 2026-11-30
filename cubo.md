@@ -44,3 +44,9 @@ Finalmente, el archivo se mandó al equipo de corte láser, donde se configuraro
 <p align="center"><em>Figura 5. Resultado del cubo ensamblado .</em></p>
 
 Esta práctica permitió conocer de manera más completa el proceso que existe desde realizar un diseño digital hasta convertirlo en una pieza física. También sirvió para aprender a trabajar con diferentes formatos de archivo, utilizar herramientas de diseño como SOLIDWORKS y conocer de manera práctica el funcionamiento y uso de la cortadora láser.
+
+## Más evidencias del corte laser
+
+![Cortadora](assets/img/glowforce.png)
+
+<p align="center"><em>Figura 5. evidencia .</em></p>
