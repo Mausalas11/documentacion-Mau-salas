@@ -9,7 +9,7 @@ nav_order: 1
 <div class="bio-layout">
   <div class="bio-profile">
     <div class="bio-photo-placeholder">
-      <span>📷<br>ESPACIO PARA TU FOTO</span>
+      <span>📷<br>assets/img/yomau.jpeg</span>
     </div>
     <a class="bio-instagram" href="https://www.instagram.com/mausalase11/" target="_blank" rel="noopener noreferrer">📷 Instagram: @mausalase11</a>
   </div>
