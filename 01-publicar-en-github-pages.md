@@ -41,7 +41,7 @@ Esta fue la parte que más tiempo me llevó. Agregué mi información personal:
 - Mis metas a futuro.
 - Mis fortalezas y áreas en las que quiero mejorar.
 
-![Figura 2 — acerca de mi](assets/img/03-markdown/acerca de mi.png)
+![Figura 2 — acerca de mi](assets/img/acerca de mi.png)
 
 Quise que se sintiera como una pequeña autobiografía y no solo una lista de datos sueltos, así que reescribí el contenido varias veces hasta que sentí que reflejaba quién soy realmente.
 
