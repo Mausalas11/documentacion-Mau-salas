@@ -16,7 +16,7 @@ nav_order: 1
   <div class="bio-text">
     <p>Mi nombre es Mauricio Salas Espinosa, nacido en CDMX y actualmente me dedicó a ser estudiante de tiempo completó en la Universidad Iberoamericana de la CDMX, cursando la carrera de ingeniería en mecatróncia y sistemas ciberfísicos.</p>
 
-    <p>Aparte de la pasión por la tecnología soy alguien muy activó, ya que toda mi vide practiqué fútbol americano y es el deporte que amo, pero por el moemento no puedo continuar asi que decidí entrar al equipo representativo de flag football de la Universidad.</p>
+    <p>Aparte de la pasión por la tecnología soy alguien muy activó, ya que toda mi vida practiqué fútbol americano y es el deporte que amó, pero por el moemento no puedo continuar asi que decidí entrar al equipo representativo de flag football de la Universidad.</p>
 
     <p>Otras de mis pasiones son los videojuegos, que los eh amado desde muy pequeño y han estado presentes en toda mi niñez.</p>
 
