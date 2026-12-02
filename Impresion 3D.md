@@ -4,3 +4,148 @@ title: "Impresion 3D"
 nav_order: 7
 permalink: /impresion-3d/
 ---
+
+<div class="print3d-labels"><span>Diseño CAD</span><span>Fabricación aditiva</span><span>Inteligencia artificial</span><span>Comparación de procesos</span></div>
+
+## Introducción
+
+En esta práctica trabajé con **dos modelos tridimensionales desarrollados de maneras diferentes**: una **abeja que diseñé personalmente** y un **gólem de cobre cuyo modelo fue generado mediante inteligencia artificial**.
+
+El objetivo fue comparar lo que implica **crear y ajustar una geometría manualmente** frente a partir de una propuesta generada por una herramienta de IA, así como observar qué sucede cuando un diseño digital se lleva a la impresión 3D.
+
+No se trata de comparar únicamente cuál figura se ve mejor. La diferencia importante está en **quién toma las decisiones de diseño**, cuánto control se tiene sobre las piezas, qué ajustes necesita el modelo y cómo se comprueba su viabilidad en la fabricación.
+
+## 1. Proyecto A — Abeja diseñada por mí
+
+### 1.1 Modelado en CAD
+
+Para la abeja trabajé directamente sobre su geometría en un programa de **diseño asistido por computadora (CAD)**. El modelo tiene una apariencia geométrica de bloques, con cuerpo, cabeza, elementos de unión y partes móviles o articuladas, especialmente en la zona de las alas.
+
+El trabajo manual requiere decidir las dimensiones, organizar las piezas y revisar cómo encajan. También permite modificar una parte sin depender de que una IA vuelva a interpretar el modelo completo.
+
+<div class="print3d-grid">
+<figure class="print3d-media">
+  <img loading="lazy" decoding="async" src="{{ '/assets/impresion3d/IMG-20261018-WA0037.jpeg' | relative_url }}" alt="Vista CAD frontal de abeja tridimensional diseñada manualmente" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
+  <div class="print3d-missing">Fotografía pendiente de subir: <code>IMG-20261018-WA0037.jpeg</code></div>
+  <figcaption>Vista del cuerpo, rostro y puntos de unión de la abeja.</figcaption>
+</figure>
+<figure class="print3d-media">
+  <img loading="lazy" decoding="async" src="{{ '/assets/impresion3d/image-1792478797677.jpg' | relative_url }}" alt="Ensamble CAD de la abeja con alas articuladas vistas desde arriba" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
+  <div class="print3d-missing">Fotografía pendiente de subir: <code>image-1792478797677.jpg</code></div>
+  <figcaption>Detalle de las alas, uniones y su disposición dentro del ensamble.</figcaption>
+</figure>
+</div>
+
+### 1.2 Ajuste de piezas y ensamble
+
+El diseño no termina con la apariencia exterior. Al integrar varias piezas hay que prestar atención a la **coincidencia de los orificios, el movimiento de las articulaciones y los espacios entre componentes**. La imagen siguiente muestra el modelo desde otro ángulo, lo que ayuda a revisar la posición relativa de las piezas.
+
+<figure class="print3d-media">
+  <img loading="lazy" decoding="async" src="{{ '/assets/impresion3d/image-1792479435068.jpg' | relative_url }}" alt="Modelo de la abeja abierta en visor tridimensional" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
+  <div class="print3d-missing">Fotografía pendiente de subir: <code>image-1792479435068.jpg</code></div>
+  <figcaption>Revisión del modelo desde un ángulo distinto en el visor 3D.</figcaption>
+</figure>
+
+### 1.3 Revisión en visor 3D
+
+Después del modelado, el archivo se visualizó en un visor de modelos STL. Esta etapa permite comprobar la forma general de la figura fuera del entorno del CAD y observar posibles problemas antes de imprimirla.
+
+<figure class="print3d-media">
+  <img loading="lazy" decoding="async" src="{{ '/assets/impresion3d/IMG-20261015-WA0096.jpeg' | relative_url }}" alt="Vista de la abeja en un visor STL con modelo azul claro" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
+  <div class="print3d-missing">Fotografía pendiente de subir: <code>IMG-20261015-WA0096.jpeg</code></div>
+  <figcaption>Modelo abierto en un visor de archivos STL antes de su fabricación.</figcaption>
+</figure>
+
+### 1.4 Grabación del proceso de diseño
+
+<figure class="print3d-video">
+  <video controls playsinline preload="metadata" poster="{{ '/assets/impresion3d/image-1792478797677.jpg' | relative_url }}" aria-label="Grabación del diseño de la abeja en CAD">
+    <source src="{{ '/assets/impresion3d/VID_20261019_002519.mp4' | relative_url }}" type="video/mp4">
+    Tu navegador no puede reproducir este video.
+  </video>
+  <figcaption>Grabación del modelo de la abeja en el programa CAD. El video se visualizará al subir el archivo MP4.</figcaption>
+</figure>
+
+### 1.5 Impresión 3D y resultado físico
+
+Una vez preparado el diseño, se llevó a una **impresora 3D Creality**. Las fotografías registran el proceso de impresión y las piezas obtenidas. Como sucede con cualquier pieza impresa, el resultado físico sirve para revisar los ajustes, la definición de los detalles y la unión de las partes.
+
+<div class="print3d-grid">
+<figure class="print3d-media">
+  <img loading="lazy" decoding="async" src="{{ '/assets/impresion3d/IMG_20261020_152254.jpg' | relative_url }}" alt="Impresora 3D Creality fabricando piezas blancas del modelo" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
+  <div class="print3d-missing">Fotografía pendiente de subir: <code>IMG_20261020_152254.jpg</code></div>
+  <figcaption>Piezas de la abeja durante el proceso de fabricación.</figcaption>
+</figure>
+<figure class="print3d-media">
+  <img loading="lazy" decoding="async" src="{{ '/assets/impresion3d/IMG-20261020-WA0025.jpeg' | relative_url }}" alt="Varias piezas blancas impresas en la plataforma de la impresora Creality" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
+  <div class="print3d-missing">Fotografía pendiente de subir: <code>IMG-20261020-WA0025.jpeg</code></div>
+  <figcaption>Piezas impresas sobre la base de fabricación.</figcaption>
+</figure>
+</div>
+
+<figure class="print3d-media print3d-wide">
+  <img loading="lazy" decoding="async" src="{{ '/assets/impresion3d/IMG-20261020-WA0027.jpeg' | relative_url }}" alt="Figura blanca de abeja impresa y ensamblada" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
+  <div class="print3d-missing">Fotografía pendiente de subir: <code>IMG-20261020-WA0027.jpeg</code></div>
+  <figcaption>Resultado físico mostrado: abeja impresa en 3D, con sus componentes ensamblados.</figcaption>
+</figure>
+
+## 2. Proyecto B — Gólem de cobre generado con inteligencia artificial
+
+Para la segunda figura utilicé un **modelo de gólem de cobre generado mediante IA**. En vez de construir manualmente cada elemento de su geometría, el punto de partida fue un resultado producido por la herramienta.
+
+La imagen muestra un modelo de estilo cúbico, con cabeza, cuerpo, brazos, piernas y un elemento superior característico. El archivo se presenta como **STL de 48 mm** en la evidencia compartida.
+
+<figure class="print3d-media print3d-wide">
+  <img loading="lazy" decoding="async" src="{{ '/assets/impresion3d/Etapa_5_modelo_completo.png' | relative_url }}" alt="Render de un gólem de cobre de apariencia cúbica, STL de 48 milímetros, generado con IA" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
+  <div class="print3d-missing">Fotografía pendiente de subir: <code>Etapa_5_modelo_completo.png</code></div>
+  <figcaption>Modelo de gólem de cobre generado con IA, presentado como archivo STL de 48 mm.</figcaption>
+</figure>
+
+**Lo que aporta este método:** permite obtener con rapidez una propuesta tridimensional que después puede revisarse, ajustarse y prepararse para fabricación. Sin embargo, generar una figura no garantiza automáticamente que tenga tolerancias adecuadas, articulaciones funcionales o una geometría lista para imprimir.
+
+En este caso, las imágenes compartidas documentan **el modelo digital del gólem**. No hay una fotografía de una impresión física del gólem, de modo que no lo presento como una pieza ya fabricada.
+
+## 3. Comparación — IA frente al diseño realizado por mí
+
+| Aspecto | Abeja: diseño propio | Gólem: modelo con IA |
+|:--|:--|:--|
+| **Autoría del modelado** | Yo construí el modelo en CAD | La IA generó el modelo base |
+| **Punto de partida** | Decisiones manuales sobre formas y componentes | Resultado generado a partir de la herramienta de IA |
+| **Control geométrico** | Puedo intervenir directamente en medidas y ensambles | Debo inspeccionar y, si hace falta, corregir el resultado |
+| **Articulaciones** | Hay evidencia de alas y uniones modeladas | No se ha documentado un mecanismo articulado |
+| **Verificación** | CAD, visor STL e impresión física | Imagen del modelo STL |
+| **Resultado documentado** | Diseño e impresión de la abeja | Diseño digital del gólem |
+
+### Lo que aprendí de ambos procesos
+
+**Diseñar por mi cuenta** implicó tomar decisiones y comprobar cómo una pieza se relaciona con otra. Fue un proceso más directo en cuanto al control sobre la geometría, pero también exigió revisar ensambles y preparar las piezas para la fabricación.
+
+**Trabajar con IA** facilitó obtener una propuesta tridimensional sin modelar manualmente toda la figura. La principal diferencia es que un resultado generado necesita validación: una forma que parece correcta en pantalla puede necesitar modificaciones para imprimirse o ensamblarse.
+
+Por eso, la IA puede ser una **herramienta de apoyo al diseño**, pero no reemplaza las decisiones técnicas sobre dimensiones, ajustes, resistencia y fabricación.
+
+## 4. Conclusión
+
+La práctica permitió comparar dos maneras de desarrollar una figura 3D. En la **abeja**, el mayor aprendizaje estuvo en el modelado propio, la organización del ensamble y el paso del archivo digital a una pieza física. En el **gólem**, la experiencia consistió en utilizar IA para obtener un modelo tridimensional y reconocer la necesidad de evaluar su geometría antes de fabricar.
+
+Ambos enfoques pueden complementarse: la IA ayuda a explorar formas o acelerar propuestas, mientras que el diseño manual permite ajustar con precisión las piezas cuando se requiere un montaje funcional.
+
+**Autor:** Leonardo García Contreras  
+**Área:** Ingeniería en Mecatrónica · CAD · impresión 3D · inteligencia artificial
+
+<style>
+.print3d-labels{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 25px}
+.print3d-labels span{font-size:.8rem;border:1px solid #bdcdd7;background:#f1f6f8;color:#334c60;padding:5px 11px;border-radius:25px}
+.print3d-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:20px 0}
+.print3d-media{max-width:680px;margin:20px auto 28px;text-align:center}
+.print3d-grid .print3d-media{margin:0}
+.print3d-media.print3d-wide{max-width:760px}
+.print3d-media img{display:block;width:100%;max-height:620px;object-fit:contain;border-radius:12px;border:1px solid #d9e2e7;background:#f3f6f8}
+.print3d-grid .print3d-media img{max-height:470px}
+.print3d-media figcaption,.print3d-video figcaption{font-size:.9rem;color:#5d6d78;line-height:1.55;margin-top:9px}
+.print3d-missing{display:none;border:1px dashed #aac0cd;border-radius:10px;min-height:160px;align-items:center;justify-content:center;padding:15px;background:#f5f8fa;color:#536a78}
+.print3d-media.print3d-unavailable .print3d-missing{display:flex}
+.print3d-video{max-width:800px;margin:22px auto 30px;text-align:center}
+.print3d-video video{display:block;width:100%;max-height:520px;border-radius:12px;background:#10151c}
+@media(max-width:750px){.print3d-grid{grid-template-columns:1fr}.print3d-grid .print3d-media{max-width:100%}}
+</style>
