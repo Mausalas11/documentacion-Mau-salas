@@ -786,50 +786,9 @@ void loop()
   // Esperamos 1 segundo
   delay(1000);
 }
+
 ```
-## 20 Dos servomotores con un potenciómetro
-Link del video: [Práctica_20](https://youtu.be/vb8Seued3eY)
-![Práctica_21](assets/img/Tarea_1/practicas/21.png)
-
-En esta práctica, se utilizaron dos servomotores y sus posiciones estaban definidas por un solo potenciómetro.
-
-Código práctica :
-```yml
-// C++ code
-#include <Servo.h>
-int valor;		//variable que almacena la lectura analógica raw
-int pos;        //Variable que almacena la posicion del servo
-
-
-//Le decimos al codigo que va a existir un servo
-//llamado my servo
-Servo myservo1;
-Servo myservo2;
-
-void setup()
-{
-  //Le decimos al codigo donde esta conectado el servo 1
-  myservo1.attach(9);
-  //Le decimos al codigo donde esta conectado el servo 2
-  myservo2.attach(2);
-}
-
-void loop()
-{
-  // leemos el valor de potenciometro
-  valor = analogRead(A0);
-  //Convertimos el valor del potenciometro a una 
-  //que entienda el servo
-  pos = map(valor, 0, 1023, 0, 180);
-  //Mandamos la posicion al servo 1
-  myservo1.write(pos);
-  //Mandamos la posicion al servo 2
-  myservo2.write(pos);
-  //esperamos un poco para que se mueva
-  delay(10);
-}
-```
-## 21 Dos servomotores con dos potenciómetros
+## 20 Dos servomotores con dos potenciómetros
 Link del video: [Práctica_21](https://youtu.be/ZUcOmecNfMw)
 ![Práctica_22](assets/img/Tarea_1/practicas/22.png)
 
