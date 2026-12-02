@@ -14,11 +14,11 @@ nav_order: 1
     <a class="bio-instagram" href="https://www.instagram.com/mausalase11/" target="_blank" rel="noopener noreferrer">📷 Instagram: @mausalase11</a>
   </div>
   <div class="bio-text">
-    <p>Mi nombre es Mauricio Salas Espinosa, nacido en CDMX y actualmente me dedico a ser estudiante de tiempo completo en la Universidad Iberoamericana de la CDMX, cursando la carrera de ingenieria en mecatroncia y sistemas ciberfisicos.</p>
+    <p>Mi nombre es Mauricio Salas Espinosa, nacido en CDMX y actualmente me dedicó a ser estudiante de tiempo completó en la Universidad Iberoamericana de la CDMX, cursando la carrera de ingeniería en mecatróncia y sistemas ciberfísicos.</p>
 
-    <p>Aparte de la pasion por la tecnologia soy alguien muy activo, ya que toda mi vide practique futbol americano y es el deporte que amo pero por el moemento no puedo continuar asi que decidi entrar al equipo representativo de flag football.</p>
+    <p>Aparte de la pasión por la tecnología soy alguien muy activó, ya que toda mi vide practiqué fútbol americano y es el deporte que amo, pero por el moemento no puedo continuar asi que decidí entrar al equipo representativo de flag football de la Universidad.</p>
 
-    <p>Otras de mis pasiones son los videojuegos que los eh amado desde muy pequeño y me han esyado presentes en toda mi niñez.</p>
+    <p>Otras de mis pasiones son los videojuegos, que los eh amado desde muy pequeño y han estado presentes en toda mi niñez.</p>
 
   </div>
 </div>
