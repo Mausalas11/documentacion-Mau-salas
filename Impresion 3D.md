@@ -5,7 +5,7 @@ nav_order: 7
 permalink: /impresion-3d/
 ---
 
-<div class="print3d-labels"><span>Diseño CAD</span><span>Fabricación aditiva</span><span>Inteligencia artificial</span><span>Comparación de procesos</span></div>
+<div class="print3d-labels"><span>Diseño TinkerCAD</span><span>Fabricación aditiva</span><span>Inteligencia artificial</span><span>Comparación de procesos</span></div>
 
 ## Introducción
 
@@ -19,7 +19,7 @@ No se trata de comparar únicamente cuál figura se ve mejor. La diferencia impo
 
 ### 1.1 Modelado en TinkerCad
 
-Para la mano robotica trabajé directamente sobre su geometría y diseño en el programa de **Thinkercad**. El modelo tiene una apariencia geométrica de bloques, con cuerpo, dedos, elementos de unión y partes móviles o articuladas, especialmente en la zona de los dedos.
+Para la mano robotica trabajé directamente sobre su geometría y diseño en el programa de **Tinkercad**. El modelo tiene una apariencia geométrica de bloques, rectángulos, dedos, elementos de unión y partes móviles o articuladas, especialmente en la zona de los dedos.
 
 El trabajo manual requiere decidir las dimensiones, organizar las piezas y revisar cómo encajan. También permite modificar una parte sin depender de que una IA vuelva a interpretar el modelo completo.
 
