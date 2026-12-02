@@ -546,7 +546,7 @@ void loop()
 }
 ```
 ## 14 Condición OR con botones
-Link del video: [Práctica_14](https://youtube.com/shorts/-T7_mfW067o?feature=share)
+Link del video: [Práctica_14](https://youtu.be/o2h5LZ-c8O4?si=dhnEtIeIUkV3ySDk)
 ![Práctica_15](assets/img/Tarea_1/practicas/15.png)
 
 Se simuló una condición tipo OR en el código, haciendo que, si un botón **O** ambos estaban presionados, entonces el LED se encendía, si **ninguno** se encontraba presionado, entonces se apagaba.
@@ -580,7 +580,7 @@ void loop()
 }
 ```
 ## 15 Condición AND con botones
-Link del video: [Práctica_15](https://youtube.com/shorts/EIUdnmTyj9s?feature=share)
+Link del video: [Práctica_15](https://youtu.be/9C4S-PpACxE?si=Ge16XWPBun8FxpHf)
 ![Práctica_16](assets/img/Tarea_1/practicas/16.png)
 
 En este caso se simuló una compuerta tipo AND, siendo que la condición se cumple cuando **solo si** se presionan ambos botones..
@@ -614,7 +614,7 @@ void loop()
 }
 ```
 ## 16 Contador LED
-Link del video: [Práctica_16](https://youtube.com/shorts/u-XFvtNUUe0?feature=share)
+Link del video: [Práctica_16](https://youtube.com/shorts/NrQ7xBSslOg?si=Xxj727TqrvCZ4foB)
 ![Práctica_17](assets/img/Tarea_1/practicas/17.png)
 
 Se diseñó un circuito de LEDs en paralelo con la función de representar una cuenta, con un código que, por cada vez que se presionaba un botón, un LED adicional se iluminaba, y al llegar al máximo de LEDs iluminados, se reiniciaba la cuenta apagando todos los LEDs.
