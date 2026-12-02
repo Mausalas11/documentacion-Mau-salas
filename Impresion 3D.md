@@ -41,9 +41,9 @@ El trabajo manual requiere decidir las dimensiones, organizar las piezas y revis
 El diseño no termina con la apariencia exterior. Al integrar varias piezas hay que prestar atención a la **coincidencia de los orificios, el movimiento de las articulaciones y los espacios entre componentes**. La imagen siguiente muestra el modelo desde otro ángulo, lo que ayuda a revisar la posición relativa de las piezas.
 
 <figure class="print3d-media">
-  <img loading="lazy" decoding="async" src="{{ '/assets/impresion3d/image-1792479435068.jpg' | relative_url }}" alt="Modelo de la abeja abierta en visor tridimensional" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
+  <img loading="lazy" decoding="async" src="{{ '/assets/img/ajustes 3d.jpeg' | relative_url }}" alt="Modelo de la abeja abierta en visor tridimensional" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
   <div class="print3d-missing">Fotografía pendiente de subir: <code>image-1792479435068.jpg</code></div>
-  <figcaption>Revisión del modelo desde un ángulo distinto en el visor 3D.</figcaption>
+  <figcaption>Revisión del modelo desde un ángulo distinto en el visor 3D para verificar que queden exactos los cortes.</figcaption>
 </figure>
 
 ### 1.3 Revisión en visor 3D
