@@ -7,14 +7,6 @@ permalink: /semana-1-portafolio/
 
 # Semana 1: Portafolio web
 
----
-layout: default
-title: "03 · Semana 1"
-nav_order: 3
----
-
-# Semana 1
-
 Esta primera semana estuvo enfocada en comenzar a personalizar mi página web hecha con GitHub Pages. A continuación documento paso a paso todo el proceso que seguí, desde los primeros cambios hasta los obstáculos que me encontré en el camino.
 
 ## Paso 1: Explorar la estructura del repositorio
