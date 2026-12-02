@@ -142,7 +142,7 @@ Los potenciómetros trabajan como entradas analógicas. El Arduino lee valores e
 *Nota eléctrica:* al trabajar con cuatro servomotores conviene usar una alimentación de 5 V con suficiente corriente y mantener *GND común* entre la fuente y el Arduino. Esto evita reinicios y movimientos erráticos causados por caídas de voltaje.
 
 # Código utilizado
-
+```
 cpp
 #include <Servo.h>
 
@@ -224,6 +224,7 @@ void loop() {
   delay(10);
 }
 
+```
 ## Funcionamiento del programa
 
 El programa utiliza la biblioteca Servo.h. Cada potenciómetro se lee de forma continua mediante analogRead(). Después, la función map() convierte la lectura analógica en un ángulo para el servo correspondiente.
