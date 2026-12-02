@@ -17,7 +17,7 @@ No se trata de comparar únicamente cuál figura se ve mejor. La diferencia impo
 
 ## 1. Proyecto 1 — Mano robótica hecha por mí
 
-### 1.1 Modelado en CAD
+### 1.1 Modelado en TinkerCad
 
 Para la mano robotica trabajé directamente sobre su geometría y diseño en el programa de **Thinkercad**. El modelo tiene una apariencia geométrica de bloques, con cuerpo, dedos, elementos de unión y partes móviles o articuladas, especialmente en la zona de los dedos.
 
