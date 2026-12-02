@@ -48,6 +48,6 @@ Esta práctica permitió conocer de manera más completa el proceso que existe d
 ## Más evidencias del corte laser
 
 <video muted controls width="600">
-  <source src="{{ 'vid(assets/img/cortelaser.mp4)' | relative_url }}" type="video/mp4">
+  <source src="{{ '(assets/img/cortelaser.mp4)' | relative_url }}" type="video/mp4">
 </video>
 
