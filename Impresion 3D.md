@@ -9,17 +9,17 @@ permalink: /impresion-3d/
 
 ## Introducción
 
-En esta práctica trabajé con **dos modelos tridimensionales desarrollados de maneras diferentes**: una **abeja que diseñé personalmente** y un **gólem de cobre cuyo modelo fue generado mediante inteligencia artificial**.
+En esta práctica trabajé con **dos modelos tridimensionales desarrollados de maneras diferentes**: una **una mano róbotica que diseñé personalmente** y un **casco de Halo que fue generado mediante inteligencia artificial**.
 
 El objetivo fue comparar lo que implica **crear y ajustar una geometría manualmente** frente a partir de una propuesta generada por una herramienta de IA, así como observar qué sucede cuando un diseño digital se lleva a la impresión 3D.
 
 No se trata de comparar únicamente cuál figura se ve mejor. La diferencia importante está en **quién toma las decisiones de diseño**, cuánto control se tiene sobre las piezas, qué ajustes necesita el modelo y cómo se comprueba su viabilidad en la fabricación.
 
-## 1. Proyecto A — Abeja diseñada por mí
+## 1. Proyecto 1 — Mano robótica hecha por mí
 
 ### 1.1 Modelado en CAD
 
-Para la abeja trabajé directamente sobre su geometría en un programa de **diseño asistido por computadora (CAD)**. El modelo tiene una apariencia geométrica de bloques, con cuerpo, cabeza, elementos de unión y partes móviles o articuladas, especialmente en la zona de las alas.
+Para la mano robotica trabajé directamente sobre su geometría y diseño en el programa de **Thinkercad**. El modelo tiene una apariencia geométrica de bloques, con cuerpo, dedos, elementos de unión y partes móviles o articuladas, especialmente en la zona de los dedos.
 
 El trabajo manual requiere decidir las dimensiones, organizar las piezas y revisar cómo encajan. También permite modificar una parte sin depender de que una IA vuelva a interpretar el modelo completo.
 
@@ -89,9 +89,9 @@ Una vez preparado el diseño, se llevó a una **impresora 3D Creality**. Las fot
   <figcaption>Resultado físico mostrado: abeja impresa en 3D, con sus componentes ensamblados.</figcaption>
 </figure>
 
-## 2. Proyecto B — Gólem de cobre generado con inteligencia artificial
+## 2. Proyecto 2 — Casco de Halo diseñado por IA
 
-Para la segunda figura utilicé un **modelo de gólem de cobre generado mediante IA**. En vez de construir manualmente cada elemento de su geometría, el punto de partida fue un resultado producido por la herramienta.
+Para la segunda figura utilicé una **imagen de google donde se mostraba un casco de Halo y lo puse en el programa de **. En vez de construir manualmente cada elemento de su geometría, el punto de partida fue un resultado producido por la herramienta.
 
 La imagen muestra un modelo de estilo cúbico, con cabeza, cuerpo, brazos, piernas y un elemento superior característico. El archivo se presenta como **STL de 48 mm** en la evidencia compartida.
 
