@@ -25,7 +25,7 @@ El trabajo manual requiere decidir las dimensiones, organizar las piezas y revis
 
 <div class="print3d-grid">
 <figure class="print3d-media">
-  <img loading="lazy" decoding="async" src="{{ '/assets/impresion3d/IMG-20261018-WA0037.jpeg' | relative_url }}" alt="Vista CAD frontal de abeja tridimensional diseñada manualmente" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
+  <img loading="lazy" decoding="async" src="{{ '/assets/img/modelado 1 .jpeg' | relative_url }}" alt="Vista CAD frontal de abeja tridimensional diseñada manualmente" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
   <div class="print3d-missing">Fotografía pendiente de subir: <code>IMG-20261018-WA0037.jpeg</code></div>
   <figcaption>Vista del cuerpo, rostro y puntos de unión de la abeja.</figcaption>
 </figure>
