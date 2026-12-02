@@ -66,7 +66,7 @@ Modifiqué el archivo `custom.css` para ajustar la paleta de colores:
 2. Cambié el color principal de [color anterior] a [color nuevo].
 3. Guardé, hice commit y push para ver el cambio reflejado.
 
-![Figura 3 — colores](assets/img/03-markdown/colores.png)
+![Figura 3 — colores](assets/img/colores.png)
 
 ## Paso 6: Agregar mi foto de perfil
 
@@ -80,7 +80,7 @@ Quise agregar un enlace a mi Instagram en la parte superior del sitio, junto al 
 
 aux_links:
   "instagram":
-    - "https://instagram.com/leo_gxc_"
+    - "https://instagram.com/mausalase11"
   "Repositorio en GitHub":
     - "https://github.com/HuberGiron/portafolio-just-the-docs"
 ```
