@@ -877,49 +877,7 @@ void loop()
   //esperamos un poco para que se mueva
   delay(10);
 }
-```
-## 22 Servomotor con fuente externa
-Link del video: [Práctica_22](https://youtube.com/shorts/ZWjGVZDHUgw?feature=share)
-![Práctica_23](assets/img/Tarea_1/practicas/23.png)
 
-Dentro de esta última práctica, se conectó una fuente externa a los pines Vcc y GND del servomotor para brindarle potencia diferente a la proporcionada por el arduino.
-
-Código práctica :
-```yml
-// C++ code
-#include <Servo.h>
-int valor;		//variable que almacena la lectura analógica raw
-int pos;        //Variable que almacena la posicion del servo
-
-
-//Le decimos al codigo que va a existir un servo
-//llamado my servo
-Servo myservo1;
-Servo myservo2;
-
-void setup()
-{
-  //Le decimos al codigo donde esta conectado el servo 1
-  myservo1.attach(9);
-  //Le decimos al codigo donde esta conectado el servo 2
-  myservo2.attach(2);
-}
-
-void loop()
-{
-  // leemos el valor de potenciometro
-  valor = analogRead(A0);
-  //Convertimos el valor del potenciometro a una 
-  //que entienda el servo
-  pos = map(valor, 0, 1023, 0, 180);
-  //Mandamos la posicion al servo 1
-  myservo1.write(pos);
-  //Mandamos la posicion al servo 2
-  myservo2.write(pos);
-  //esperamos un poco para que se mueva
-  delay(10);
-}
-```
 ## Concluisón
 
 Estas prácticas son fundamentales ya que, gracias a ellas, podemos conocer las funciones básicas de arduino IDE, apreciamos la distribución de los pines en el microcontrolador Arduino UNO, realizamos varios sistemas con varios componentes electrónicos y comprobamos el funcionamiento del códgico en conjunto con los circuitos armados. Este tipo de herramientas nos abre las puertas para poder diseñar, construir y aplicar diversas herramientas de sistemas, facilitando así la realización de proyectos mecatrónicos.
