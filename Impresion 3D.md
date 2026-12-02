@@ -27,12 +27,12 @@ El trabajo manual requiere decidir las dimensiones, organizar las piezas y revis
 <figure class="print3d-media">
   <img loading="lazy" decoding="async" src="{{ '/assets/img/modelado 1 .jpeg' | relative_url }}" alt="Vista trasera de como se diseñó manualmente la articulación de los dedos." onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
   <div class="print3d-missing">Fotografía pendiente de subir: <code>IMG-20261018-WA0037.jpeg</code></div>
-  <figcaption>Vista del cuerpo, rostro y puntos de unión de la abeja.</figcaption>
+  <figcaption>Vista trasera de como se diseñó manualmente la articulación de los dedos.</figcaption>
 </figure>
 <figure class="print3d-media">
-  <img loading="lazy" decoding="async" src="{{ '/assets/img/boceto.jpeg' | relative_url }}" alt="Ensamble de laa articulaciones con la mano vista desde arriba" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
+  <img loading="lazy" decoding="async" src="{{ '/assets/img/boceto.jpeg' | relative_url }}" alt="Ensamble de la articulaciones con la mano vista desde arriba" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
   <div class="print3d-missing">Fotografía pendiente de subir: <code>image-1792478797677.jpg</code></div>
-  <figcaption>Detalle de las alas, uniones y su disposición dentro del ensamble.</figcaption>
+  <figcaption>"Ensamble de la articulaciones con la mano vista desde arriba.</figcaption>
 </figure>
 </div>
 
