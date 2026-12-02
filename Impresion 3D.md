@@ -56,7 +56,7 @@ Después del modelado, el archivo se visualizó en un visor de modelos STL. Esta
   <figcaption>Modelo abierto en un visor de archivos STL antes de su fabricación.</figcaption>
 </figure>
 
-### 1.4 Grabación del proceso de diseño
+### 1.4 Evidencía del proceso de diseño
 
 <figure class="print3d-video">
   <video controls playsinline preload="metadata" poster="{{ '/assets/impresion3d/image-1792478797677.jpg' | relative_url }}" aria-label="Grabación del diseño de la abeja en CAD">
