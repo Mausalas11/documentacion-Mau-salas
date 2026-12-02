@@ -30,7 +30,7 @@ Estuve probando distintas combinaciones de `nav_order` hasta lograr un menú con
 
 **Obstáculo encontrado:** cambiaba el `title` de un archivo (por ejemplo `03-markdown.md`) y esperaba ver el nuevo título en el panel de archivos del editor, pero seguía mostrando el nombre del archivo tal cual. Pensé que el cambio no funcionaba, hasta que entendí que el panel de archivos siempre muestra el *nombre del archivo*, mientras que el `title` solo se refleja una vez publicada la página, en el menú de navegación y en el encabezado del navegador. Nombre de archivo y título de página son cosas distintas.
 
-![Figura 1— titulo](assets/img/03-markdown/titulo.png)
+![Figura 1— titulo](assets/img/titulo.png)
 
 ## Paso 3: Escribir la sección "Acerca de mí"
 Esta fue la parte que más tiempo me llevó. Agregué mi información personal:
