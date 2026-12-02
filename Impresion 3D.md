@@ -51,7 +51,7 @@ El diseño no termina con la apariencia exterior. Al integrar varias piezas hay 
 Después del modelado, el archivo se visualizó en un visor de modelos STL. Esta etapa permite comprobar la forma general de la figura fuera del entorno del CAD y observar posibles problemas antes de imprimirla.
 
 <figure class="print3d-media">
-  <img loading="lazy" decoding="async" src="{{ '/assets/impresion3d/IMG-20261015-WA0096.jpeg' | relative_url }}" alt="Vista de la abeja en un visor STL con modelo azul claro" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
+  <img loading="lazy" decoding="async" src="{{ '/assets/img/Captura de pantalla visor.png' | relative_url }}" alt="Vista de la abeja en un visor STL con modelo azul claro" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
   <div class="print3d-missing">Fotografía pendiente de subir: <code>IMG-20261015-WA0096.jpeg</code></div>
   <figcaption>Modelo abierto en un visor de archivos STL antes de su fabricación.</figcaption>
 </figure>
