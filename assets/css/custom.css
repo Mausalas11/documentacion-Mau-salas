@@ -47,19 +47,21 @@ a:hover { color: #00596D; }
 /* Make the sidebar navigation easier to read. */
 .side-bar .nav-list-link,
 .side-bar .nav-list .nav-list-item .nav-list-link {
-  font-size: 1.2rem !important;
+  font-size: 1.05rem !important;
   line-height: 1.5 !important;
-  padding-top: .65rem !important;
-  padding-bottom: .65rem !important;
+  padding-top: .5rem !important;
+  padding-bottom: .5rem !important;
 }
-.side-bar .site-title .site-logo,
-.side-bar .site-title img {
+.side-bar .site-title .site-logo {
   display: block !important;
+  width: 180px !important;
+  height: 54px !important;
   max-width: 180px !important;
-  max-height: 64px !important;
-  width: auto !important;
-  height: auto !important;
-  object-fit: contain !important;
+  max-height: 54px !important;
+  background-image: url("/documentacion-Mau-salas/assets/img/logotipo.png?v=6") !important;
+  background-position: left center !important;
+  background-repeat: no-repeat !important;
+  background-size: contain !important;
 }
 .side-bar .nav-list-link:hover,
 .side-bar .nav-list-link.active {
