@@ -7,7 +7,7 @@ nav_order: 8
 # CNC con lápiz 3D
 
 ## Arquitectura de la CNC
-Para este proyecto se está realizando una *CNC cartesiana de 3 ejes*, tomando como referencia la CNC documentada en el siguiente sitio:
+Para este proyecto mi equipo (Leonardo García, Yeferson Vega, Sara Moncada y Fernanda) decidimos hacer algo diferente y realizar una *CNC cartesiana de 3 ejes con un lapíz 3D*, tomando como referencia la CNC documentada en el siguiente sitio:
 
 [Referencia CNC - Huber Girón](https://hubergiron.github.io/cnc/)
 
