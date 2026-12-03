@@ -60,7 +60,7 @@ Después del modelado, el archivo se visualizó en un visor de modelos STL. Esta
 
 <figure class="print3d-video">
   <video controls playsinline preload="metadata" poster="{{ '/assets/impresion3d/image-1792478797677.jpg' | relative_url }}" aria-label="Grabación del diseño de la abeja en CAD">
-    <source src="{{ '/assets/impresion3d/VID_20261019_002519.mp4' | relative_url }}" type="video/mp4">
+    <source src="{{ '/assets/img/vid mano diseño.mp4' | relative_url }}" type="video/mp4">
     Tu navegador no puede reproducir este video.
   </video>
   <figcaption>Grabación del modelo de la abeja en el programa CAD. El video se visualizará al subir el archivo MP4.</figcaption>
