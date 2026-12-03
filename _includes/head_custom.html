@@ -1,1 +1,25 @@
-<link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}?v=6">
+<link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}?v=7">
+<style>
+  /* Overrides finales: permanecen iguales en todas las páginas del portafolio. */
+  .side-bar .site-title .site-logo,
+  .side-bar .site-logo {
+    display: block !important;
+    flex: 0 0 180px !important;
+    width: 180px !important;
+    height: 56px !important;
+    max-width: 180px !important;
+    max-height: 56px !important;
+    background-image: url("{{ '/assets/img/logotipo.png' | relative_url }}") !important;
+    background-position: left center !important;
+    background-repeat: no-repeat !important;
+    background-size: contain !important;
+  }
+  .side-bar .nav-list-link,
+  .side-bar .nav-list .nav-list-item .nav-list-link,
+  .side-bar .nav-list-link:visited {
+    font-size: 1rem !important;
+    line-height: 1.4 !important;
+    padding-top: .5rem !important;
+    padding-bottom: .5rem !important;
+  }
+</style>
