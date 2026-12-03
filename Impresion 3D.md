@@ -94,12 +94,12 @@ Se usaron los softwares correspondientes para cada impresora para dar los últim
 #### Fotografías adicionales del resultado físico
 
 <div class="print3d-grid print3d-extra-grid">
-  <figure class="print3d-media print3d-slot">
-    <div class="print3d-upload-slot"><span class="print3d-slot-icon">＋</span><strong>/assets/img/resultado bambu.jpeg1</strong><small>/assets/img/resultado bambu.jpeg</small></div>
+  <figure class="print3d-media">
+    <img loading="lazy" decoding="async" src="{{ '/assets/img/resultado bambu.jpeg' | relative_url }}" alt="Resultado físico de la impresión realizada en Bambu Lab">
     <figcaption>Resultado impresora Bambu Lab</figcaption>
   </figure>
-  <figure class="print3d-media print3d-slot">
-    <div class="print3d-upload-slot"><span class="print3d-slot-icon">＋</span><strong>/assets/img/resultado creality.jpeg</strong><small>/assets/img/resultado creality.jpeg</small></div>
+  <figure class="print3d-media">
+    <img loading="lazy" decoding="async" src="{{ '/assets/img/resultado creality.jpeg' | relative_url }}" alt="Resultado físico de la impresión realizada en Creality">
     <figcaption>Resultado impresora 3D Creality</figcaption>
   </figure>
 </div>
@@ -107,12 +107,18 @@ Se usaron los softwares correspondientes para cada impresora para dar los últim
 #### Videos del proceso de impresión
 
 <div class="print3d-grid print3d-extra-grid">
-  <figure class="print3d-media print3d-slot">
-    <div class="print3d-upload-slot print3d-video-slot"><span class="print3d-slot-icon">▶</span><strong>/assets/img/impresion bambu.mp4</strong><small>/assets/img/impresion bambu.mp4</small></div>
-    <figcaption>Video del proceso de impresión Bmabu Lab</figcaption>
+  <figure class="print3d-media print3d-video">
+    <video controls playsinline preload="metadata">
+      <source src="{{ '/assets/img/impresion bambu.mp4' | relative_url }}" type="video/mp4">
+      Tu navegador no puede reproducir este video.
+    </video>
+    <figcaption>Video del proceso de impresión Bambu Lab</figcaption>
   </figure>
-  <figure class="print3d-media print3d-slot">
-    <div class="print3d-upload-slot print3d-video-slot"><span class="print3d-slot-icon">▶</span><strong>/assets/img/impresion creality.mp4</strong><small>/assets/img/impresion creality.mp4</small></div>
+  <figure class="print3d-media print3d-video">
+    <video controls playsinline preload="metadata">
+      <source src="{{ '/assets/img/impresion creality.mp4' | relative_url }}" type="video/mp4">
+      Tu navegador no puede reproducir este video.
+    </video>
     <figcaption>Video del proceso de impresión 3D Creality</figcaption>
   </figure>
 </div>
