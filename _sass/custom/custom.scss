@@ -4,5 +4,27 @@
 a, a:visited { color: #007F9B; }
 a:hover { color: #00596D; }
 .side-bar .nav-list-link, .side-bar .site-footer, .side-bar .site-footer a { color: #fff !important; }
-.side-bar .nav-list-link { font-size: 1.05rem !important; line-height: 1.5 !important; padding-top: .5rem !important; padding-bottom: .5rem !important; }
-.side-bar .site-title .site-logo { display: block !important; width: 180px !important; height: 54px !important; max-width: 180px !important; background-image: url("/documentacion-Mau-salas/assets/img/logotipo.png?v=6") !important; background-position: left center !important; background-repeat: no-repeat !important; background-size: contain !important; }
+
+/* Keep all navigation links identical, including the active page. */
+html body .side-bar #site-nav .nav-list-link,
+html body .side-bar #site-nav .nav-list-link:link,
+html body .side-bar #site-nav .nav-list-link:visited,
+html body .side-bar #site-nav .nav-list-link:hover,
+html body .side-bar #site-nav .nav-list-link:focus,
+html body .side-bar #site-nav .nav-list-link.active {
+  font-size: .9rem !important;
+  font-weight: 400 !important;
+  line-height: 1.4 !important;
+  padding-top: .45rem !important;
+  padding-bottom: .45rem !important;
+}
+
+/* The logo is an actual image rendered by the title include. */
+.side-bar .site-title .site-logo {
+  display: block !important;
+  width: 112px !important;
+  height: 48px !important;
+  max-width: 112px !important;
+  max-height: 48px !important;
+  background: none !important;
+}
