@@ -4,157 +4,250 @@ title: Proyecto CNC
 nav_order: 8
 ---
 
-# CNC con lápiz 3D
+## CNC con lápiz 3D
 
-## Arquitectura de la CNC
-Para este proyecto mi equipo (Leonardo García, Yeferson Vega, Sara Moncada y Fernanda) decidimos hacer algo diferente y realizar una *CNC cartesiana de 3 ejes con un lapíz 3D*, tomando como referencia la CNC documentada en el siguiente sitio:
+# Introducción
 
-[Referencia CNC - Huber Girón](https://hubergiron.github.io/cnc/)
+Para este proyecto mi equipo (Leonardo García, Yeferson Vega, Sara Moncada y Fernanda) decidimos hacer algo diferente e hicimos la construcción de una **CNC de tres ejes (X, Y y Z)**. La propuesta parte de una estructura de perfiles de aluminio y mecanismos de desplazamiento que permiten controlar la posición de una herramienta.
 
-La máquina trabaja con los ejes *X, Y y Z*, los cuales permiten controlar la posición de la herramienta.
+La principal modificación respecto de una CNC de dibujo convencional será **adaptar un lápiz 3D** en lugar de un lápiz común de grafito. Así, en vez de trazar únicamente sobre una superficie, la herramienta depositará filamento siguiendo una trayectoria programada para formar capas sucesivas.
 
-- *Eje X:* movimiento horizontal.
-- *Eje Y:* movimiento hacia adelante y hacia atrás.
-- *Eje Z:* movimiento vertical de la herramienta.
+La arquitectura se toma como referencia del siguiente trabajo:
 
-En nuestro proyecto se modificará la herramienta original de la CNC. En lugar de utilizar un lápiz convencional, se colocará un *lápiz 3D*, con el objetivo de depositar filamento siguiendo una trayectoria.
+[Referencia CNC — Huber Girón](https://hubergiron.github.io/cnc/)
 
-Los ejes X y Y serán utilizados para realizar la forma de la figura, mientras que el eje Z permitirá subir el lápiz entre cada una de las capas.
+<div class="cnc-section-note"><strong>Estado actual:</strong> se dispone de evidencias del diseño de piezas, preparación de perfiles, soportes y montaje de la estructura. La adaptación definitiva del lápiz 3D, la configuración de control y las pruebas completas de impresión se documentarán cuando se realicen.</div>
 
----
+## 1. Arquitectura de la CNC
 
-## Materiales y componentes
+La máquina está planteada con **tres movimientos lineales independientes**, que después se coordinan mediante instrucciones de control:
 
-Para realizar la CNC se utilizarán los siguientes materiales y componentes:
+| Eje | Movimiento | Función |
+|:--|:--|:--|
+| **X** | Horizontal | Desplazar la herramienta lateralmente |
+| **Y** | Hacia adelante y atrás | Recorrer la profundidad del área de trabajo |
+| **Z** | Vertical | Subir o bajar la herramienta respecto de la superficie |
 
-- Arduino UNO.
-- CNC Shield V3.
-- Drivers A4988.
-- Motores paso a paso NEMA 17.
-- Fuente de alimentación.
-- Cable USB.
-- Perfil de aluminio 2020.
-- Banda dentada GT2.
-- Husillo.
-- Piñón y cremallera.
-- Tornillos y elementos de unión.
-- Computadora.
-- Lápiz 3D.
-- Filamento para lápiz 3D.
+Los ejes **X e Y** permitirán seguir el contorno de una figura. El eje **Z** se utilizará para separar la herramienta de la superficie y, en la aplicación propuesta, incrementar la altura entre capas.
 
-### Imágenes de los materiales
+<div class="cnc-workflow">
+  <div><strong>Diseño digital</strong><span>Geometría y trayectoria</span></div>
+  <div><strong>Movimiento XYZ</strong><span>Transmisión mecánica</span></div>
+  <div><strong>Lápiz 3D</strong><span>Depósito de filamento</span></div>
+</div>
 
-> *Espacio para fotografías de los materiales utilizados*
+### Revisión del diseño 3D
 
-<!-- Agregar aquí una o varias fotografías de los materiales -->
+El uso de modelos y archivos **STL** ayuda a visualizar soportes, perforaciones, rebajes y zonas de ensamble antes de fabricar una pieza. La siguiente imagen corresponde a la visualización de un componente en un visor 3D; no representa por sí sola una prueba de impresión terminada.
 
----
+![Proceso de impresión]()
+## 3D
+<figure class="cnc-photo">
+<img src="{{ 'assets/img/CNC/CNC(17).jpeg.jpeg' | relative_url }}" alt="Modelado" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+</figure>
+<figure class="cnc-photo">
+<img src="{{ 'assets/img/CNC/CNC(16).jpeg' | relative_url }}" alt="Modelado" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+</figure>
+<figure class="cnc-photo">
+<img src="{{ 'assets/img/CNC/CNC(15).jpeg).jpeg' | relative_url }}" alt="Modelado" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<figcaption>Proceso y diseño.</figcaption>
+</figure>
 
-## Sistema mecánico
+## 2. Materiales y componentes
 
-La CNC utiliza *motores paso a paso NEMA 17* para generar el movimiento de los diferentes ejes.
+Los materiales previstos para el proyecto se agrupan en tres categorías:
 
-Como los motores producen un movimiento rotativo, se utilizan diferentes mecanismos para convertirlo en un desplazamiento lineal.
+| Categoría | Componentes |
+|:--|:--|
+| **Electrónica y control** | Arduino UNO, CNC Shield V3, drivers A4988, motores paso a paso NEMA 17, fuente de alimentación y cable USB |
+| **Mecánica** | Perfil de aluminio 2020, banda dentada GT2, poleas, husillo, piñón y cremallera, rodamientos, guías, soportes, tornillos y uniones |
+| **Herramienta y fabricación** | Computadora, lápiz 3D, filamento, modelos STL y componentes impresos en 3D |
 
-La CNC de referencia utiliza diferentes mecanismos dependiendo del eje:
+Esta lista describe el **sistema planeado**. Las fotografías disponibles documentan algunos de los elementos mecánicos; no se considera comprobada la instalación de todos los componentes electrónicos hasta disponer de evidencia de su montaje.
 
-- *Eje X:* banda dentada GT2.
-- *Eje Y:* husillo.
-- *Eje Z:* sistema de piñón y cremallera.
+### Preparación de materiales
 
-El eje X utiliza una banda porque permite realizar movimientos rápidos en una estructura ligera. El eje Y utiliza un husillo para obtener un movimiento más controlado y estable. Finalmente, el eje Z utiliza un sistema de piñón y cremallera para subir y bajar la herramienta.
+Los perfiles deben cortarse y ajustarse antes del ensamble. La precisión de las longitudes y la calidad de las uniones influyen en la alineación del bastidor y en el recorrido de sus carros.
 
----
+<figure class="cnc-photo">
+<img src="{{ 'assets/img/CNC/CNC(5).jpeg' | relative_url }}" alt="Persona trabajando en el corte de un perfil de aluminio en el taller" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<figcaption>Preparación de un perfil de aluminio durante la fabricación de la estructura.</figcaption>
+</figure>
 
-## Adaptación del lápiz 3D
+### Materiales pendientes de fotografiar
 
-Una de las principales modificaciones realizadas al diseño original fue sustituir el lápiz convencional por un *lápiz 3D*.
+Se añadirán imágenes individuales del Arduino UNO, la CNC Shield V3, los drivers, los motores y el lápiz 3D, cuando estén disponibles.
 
-El lápiz debe quedar colocado de manera firme sobre el eje Z para evitar movimientos durante el funcionamiento de la máquina.
+## 3. Sistema mecánico
 
-A diferencia de un lápiz normal, el lápiz 3D deposita filamento, por lo que se debe considerar tanto la velocidad de movimiento como la altura entre las diferentes capas.
+Los motores **NEMA 17** generan movimiento rotativo. Para convertirlo en desplazamiento lineal, se emplean transmisiones mecánicas y elementos de guiado. Siguiendo la arquitectura de referencia indicada para el proyecto, se propone:
 
-En nuestro proyecto cada capa tendrá aproximadamente *1 mm de altura*, por lo que después de terminar una vuelta de la figura el eje Z deberá subir 1 mm antes de comenzar la siguiente.
+- **Eje X — banda dentada GT2:** transmite el movimiento hacia el carro y resulta útil para desplazamientos relativamente rápidos.
+- **Eje Y — husillo:** transforma el giro en avance lineal, con una relación de movimiento determinada por el paso del husillo.
+- **Eje Z — piñón y cremallera:** se plantea para subir y bajar la herramienta.
 
-De esta forma, la CNC no solamente dibujará una trayectoria, sino que irá formando una figura mediante varias capas de filamento.
+Es importante distinguir ambos conceptos: **las guías** restringen la trayectoria y dan soporte; **las transmisiones** producen el avance. La correspondencia exacta de cada mecanismo con su eje se verificará durante el armado completo.
 
----
+### Base y estructura de aluminio
 
-## Estructura de la CNC
+La estructura utiliza perfiles de aluminio, con un diseño modular que facilita desmontar componentes y corregir su posición. La base debe mantener la geometría del conjunto para evitar esfuerzos indebidos sobre los carros y mecanismos de avance.
 
-La estructura de la máquina se basa en *perfil de aluminio 2020*, lo que permite tener una construcción modular y realizar ajustes en los diferentes ejes.
+<figure class="cnc-photo">
+<img src="{{ 'assets/img/CNC/CNC.jpeg' | relative_url }}" alt="Persona trabajando en el corte de un perfil de aluminio en el taller" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+</figure>
 
-También se utilizan guías y soportes que permiten mantener los movimientos de los carros de forma recta.
+### Soportes y rodamientos
 
-Es importante diferenciar entre las guías y los mecanismos de transmisión:
+Los rodamientos y soportes fijan la posición de las piezas giratorias. Su alineación es importante para evitar rozamientos y pérdidas de movimiento durante las pruebas.
 
-- Las *guías* mantienen el movimiento en una trayectoria recta.
-- La *banda, el husillo y la cremallera* son los mecanismos que generan el desplazamiento.
 
-Esta estructura permite que los tres ejes puedan trabajar de manera independiente y posteriormente coordinarse mediante el programa de control.
 
----
+<figure class="cnc-photo">
+<img src="{{ 'assets/img/CNC/CNC(2).jpeg' | relative_url }}" alt="Persona trabajando en el corte de un perfil de aluminio en el taller" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+</figure>
 
-# Hardware
+# Conjunto de sujeción y apoyo mecánico instalado sobre un perfil estructural.
 
-Para controlar los movimientos de la CNC se utilizan principalmente un *Arduino UNO, CNC Shield V3, drivers A4988 y motores NEMA 17*.
 
-El Arduino UNO funciona como el controlador principal de la CNC y ejecuta el firmware GRBL.
-Sobre el Arduino se coloca la *CNC Shield V3*, la cual permite conectar los drivers y los motores correspondientes a los ejes X, Y y Z.
+### Carro móvil y ruedas
 
-Los *drivers A4988* se encargan de controlar los motores paso a paso y permiten configurar el microstepping para obtener movimientos más suaves y precisos.
+El conjunto de ruedas permite guiar el carro sobre un perfil. Se deberán comprobar la separación, el contacto y la holgura de los componentes para que el desplazamiento sea uniforme.
 
-Los motores NEMA 17 se conectan a las salidas correspondientes de cada eje y son los encargados de realizar físicamente los movimientos de la CNC.
 
-La alimentación de los motores se realiza mediante una fuente externa, mientras que el Arduino se conecta a la computadora mediante un cable USB para cargar GRBL y comunicarse con el software de control.
+<figure class="cnc-photo">
+<img src="{{ 'assets/img/CNC/CNC(10).jpeg' | relative_url }}" alt="Persona trabajando en el corte de un perfil de aluminio en el taller" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+</figure>
 
----
+# Detalle del sistema de ruedas y de la pieza de soporte del carro móvil.
 
-# Software
 
-Para configurar y controlar la CNC se utilizan principalmente:
+## 4. Diseño y fabricación de piezas en 3D
 
-- *Arduino IDE*
-- *GRBL 1.1*
-- *OpenBuilds CONTROL*
+Para integrar los mecanismos se necesitan soportes y adaptadores diseñados según el espacio y las perforaciones disponibles. La impresión 3D permite fabricar estas piezas y modificar su geometría si el primer ajuste no resulta adecuado.
 
-## Arduino IDE
+La imagen muestra la preparación de un archivo en una impresora **Creality**. Documenta el proceso de fabricación digital, no necesariamente la finalización exitosa de esa impresión.
 
-Arduino IDE se utiliza para cargar el firmware *GRBL* al Arduino UNO.
+<figure class="cnc-photo">
+<img src="{{ 'assets/img/CNC/CNC(14).jpeg' | relative_url }}" alt="Persona trabajando en el corte de un perfil de aluminio en el taller" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+</figure>
 
-Primero se conecta el Arduino mediante USB y se selecciona la placa *Arduino UNO* y el puerto correspondiente.
+# Archivo de una pieza mecánica preparado en la impresora 3D.
 
-Después se instala la librería de GRBL y se abre el ejemplo:
+## 5. Adaptación del lápiz 3D
 
-Archivo → Ejemplos → grbl → GrblUpload
+La modificación central del proyecto consiste en **sustituir el lápiz convencional por un lápiz 3D sujeto al eje Z**. El soporte deberá mantener la herramienta estable y permitir que la punta alcance la superficie de trabajo sin interferir con los demás componentes.
 
-Finalmente se carga el programa al Arduino.
+A diferencia de un lápiz ordinario, el lápiz 3D **deposita filamento**. Por ello será necesario relacionar la velocidad de avance de X e Y con la velocidad de salida del material, la altura de la punta y el tiempo de enfriamiento.
 
----
+Como punto de partida, se propone una **altura de capa de aproximadamente 1 mm**. Al terminar la trayectoria de una capa, el eje Z subiría esa distancia antes de comenzar la siguiente. Este valor es una **meta inicial de prueba**, no un parámetro validado: puede necesitar ajustes según el lápiz, el tipo de filamento y el diámetro del material depositado.
 
-## GRBL
+### Modelo digital asociado al soporte del lápiz 3D
 
-*GRBL* es el firmware encargado de interpretar las instrucciones G-code y convertirlas en señales para controlar los motores de los ejes X, Y y Z.
+La siguiente imagen muestra un modelo tridimensional adicional compartido para la etapa de adaptación de la herramienta. Esta referencia visual permite estudiar su geometría antes de decidir cómo fijar el lápiz 3D al carro del eje Z. **Todavía se requiere comprobar el ajuste con las dimensiones reales del lápiz y del soporte.**
 
-Gracias a GRBL, el Arduino puede recibir comandos desde la computadora y ejecutar los movimientos correspondientes de la CNC.
+<figure class="cnc-photo">
+<img src="{{ 'assets/img/CNC/CNC(17).jpeg' | relative_url }}" alt="Modelo tridimensional en visor digital compartido para el desarrollo de la sujeción del lápiz 3D" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<div class="placeholder"><span>image-1794968722488.jpg</span></div>
+<figcaption>Referencia digital del diseño asociado a la adaptación de la herramienta. El soporte definitivo se validará sobre la máquina.</figcaption>
+</figure>
 
-También permite configurar parámetros importantes como la velocidad, aceleración y los pasos por milímetro de cada eje.
+### Ensamble de la estructura superior
 
----
+La siguiente imagen presenta el estado de uno de los montajes realizados: perfiles verticales, travesaño, ruedas de guiado y un motor paso a paso. La integración definitiva del lápiz 3D y la conexión del sistema de control permanecen por documentar.
 
-## OpenBuilds CONTROL
+<figure class="cnc-photo">
+<img src="{{ 'assets/img/CNC/CNC(2).jpeg' | relative_url }}" alt="Estructura CNC con motor paso a paso y carro superior de ruedas" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>cnc-07-ensamble-actual.jpg</span></div>
+<figcaption>Vista del ensamble mecánico en una de sus etapas más avanzadas.</figcaption>
+</figure>
 
-Después de instalar GRBL se utiliza *OpenBuilds CONTROL* para comunicarse con la CNC.
+## 6. Hardware y conexiones
 
-Este programa permite:
+Para controlar los tres ejes se plantea utilizar un **Arduino UNO**, una **CNC Shield V3**, **drivers A4988** y motores **NEMA 17**.
 
-- Conectarse con el Arduino.
-- Mover manualmente los ejes.
-- Comprobar el sentido de los motores.
-- Configurar parámetros de GRBL.
-- Cargar archivos G-code.
-- Ejecutar las trayectorias de la CNC.
+- **Arduino UNO:** ejecutará el firmware que interpreta las órdenes de movimiento.
+- **CNC Shield V3:** permitirá instalar los drivers y conectar los motores de los ejes X, Y y Z.
+- **Drivers A4988:** controlarán las señales de paso y dirección, además de permitir seleccionar microstepping.
+- **Motores NEMA 17:** producirán el giro de los mecanismos de transmisión.
+- **Fuente externa:** alimentará los motores; el cable USB se utilizará para programar y establecer comunicación con la computadora.
 
-Antes de comenzar con la impresión se realizan movimientos pequeños de prueba en los tres ejes para comprobar que X, Y y Z funcionen correctamente.
+Antes de energizar el equipo se deberá comprobar el cableado, ajustar la limitación de corriente de los A4988 conforme al motor utilizado y verificar la alimentación adecuada de los distintos componentes.
 
-Posteriormente se utilizará este programa para cargar la trayectoria que seguirá el *lápiz 3D* y realizar las pruebas de impresión.
+## 7. Software
+
+El sistema de control se desarrollará mediante **Arduino IDE, GRBL 1.1 y OpenBuilds CONTROL**.
+
+### 7.1 Arduino IDE
+
+Arduino IDE sirve para cargar el firmware en el Arduino UNO. El procedimiento previsto es:
+
+1. Conectar el Arduino a la computadora con el cable USB.
+2. Seleccionar la placa **Arduino UNO** y el puerto correspondiente.
+3. Instalar GRBL en la versión que se utilizará.
+4. Abrir el ejemplo de carga, normalmente **Archivo → Ejemplos → grbl → GrblUpload**, y cargarlo en la placa.
+
+Este procedimiento se completará y documentará cuando se verifique la comunicación real con la CNC.
+
+### 7.2 GRBL 1.1
+
+**GRBL** es el firmware que recibe comandos **G-code** y genera las señales necesarias para accionar los motores paso a paso.
+
+Entre los parámetros que será necesario configurar están los **pasos por milímetro**, la velocidad máxima y la aceleración de cada eje. Estos valores dependen del motor, el microstepping y las dimensiones de las transmisiones; no se deben copiar sin comprobarlos en el prototipo.
+
+### 7.3 OpenBuilds CONTROL
+
+**OpenBuilds CONTROL** permitirá comunicarse con la máquina para:
+
+- Establecer conexión con el Arduino y GRBL.
+- Mover manualmente los ejes X, Y y Z.
+- Comprobar el sentido y el recorrido de los motores.
+- Ajustar parámetros de funcionamiento.
+- Cargar y ejecutar archivos G-code con las trayectorias previstas.
+
+Antes de ejecutar una figura completa se harán desplazamientos cortos de prueba, con la herramienta retirada o asegurada, para verificar que los movimientos sean correctos.
+
+## 8. Pruebas y resultados pendientes
+
+Las fotografías muestran avances concretos en la **fabricación y el ensamble mecánico**, pero no bastan para afirmar que el control automático o la impresión multicapa ya se hayan completado.
+
+Los siguientes pasos serán:
+
+1. Verificar el alineamiento de perfiles, guías y soportes.
+2. Revisar el movimiento de los carros y la transmisión de cada eje.
+3. Conectar y probar los motores con la CNC Shield y los drivers.
+4. Configurar GRBL y validar desplazamientos conocidos.
+5. Instalar el lápiz 3D, ajustar la altura de la punta y realizar trayectorias simples.
+6. Evaluar el depósito de filamento y ajustar la separación entre capas.
+7. Registrar resultados y agregar fotografías de las pruebas.
+
+## Conclusión provisional
+
+La construcción de esta CNC permite relacionar **diseño mecánico, fabricación digital, electrónica de control y programación** en un mismo proyecto. Los avances actuales muestran el paso de los modelos y los materiales a una estructura física con soportes, ruedas, transmisión y elementos impresos en 3D.
+
+El siguiente objetivo será integrar el control de los tres ejes y adaptar el lápiz 3D para formar figuras mediante trayectorias y capas de filamento. Los resultados de funcionamiento se añadirán una vez que se hayan probado.
+
+**Autor:** Leonardo García Contreras  
+**Área:** Ingeniería en Mecatrónica · diseño mecánico · electrónica · impresión 3D  
+**Estado:** proyecto en desarrollo.
+
+<style>
+.cnc-tags{display:flex;flex-wrap:wrap;gap:9px;margin:12px 0 24px}
+.cnc-tags span{font-size:.81rem;padding:5px 11px;border:1px solid #bed0d7;border-radius:50px;background:#eef4f6;color:#46616a}
+.cnc-photo{max-width:610px;width:100%;margin:18px auto 30px;text-align:center}
+.cnc-photo.wide{max-width:900px}
+.cnc-photo img{display:block;width:100%;height:auto;object-fit:contain;max-height:800px;background:#edf2f4;border:1px solid #d7e0e5;border-radius:12px}
+.cnc-photo figcaption{font-size:.92rem;line-height:1.55;color:#53636d;margin:9px auto}
+.cnc-photo .placeholder{display:none;min-height:175px;padding:30px 14px;box-sizing:border-box;background:#f4f8fa;border:1px dashed #aac0ca;border-radius:12px;color:#486473;flex-direction:column;justify-content:center;gap:8px}
+.cnc-photo.missing .placeholder{display:flex}
+.cnc-photo .placeholder strong{font-size:1rem}
+.cnc-photo .placeholder span{font:12px monospace;overflow-wrap:anywhere}
+.cnc-next{background:#f4f8fa;border-left:3px solid #7898a8;padding:15px 18px;border-radius:6px;margin:18px 0}
+@media(max-width:650px){.cnc-photo img{max-height:none}.cnc-tags span{font-size:.75rem}}
+
+.cnc-section-note{padding:15px 17px;border-left:3px solid #7e9ba7;background:#f3f8fa;border-radius:6px;margin:18px 0}
+.cnc-steps{counter-reset:cnc-step}
+.cnc-workflow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr));gap:10px;margin:15px 0 24px}
+.cnc-workflow div{padding:13px 15px;border:1px solid #cbd9df;border-radius:8px;background:#f4f8fa}
+.cnc-workflow strong{display:block;color:#354d5a;margin-bottom:4px}
+.cnc-workflow span{font-size:.85rem;color:#55656f}
+</style>
