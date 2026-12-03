@@ -86,9 +86,9 @@ Se usaron los softwares correspondientes para cada impresora para dar los últim
 </div>
 
 <figure class="print3d-media print3d-wide">
-  <img loading="lazy" decoding="async" src="{{ '/assets/impresion3d/IMG-20261020-WA0027.jpeg' | relative_url }}" alt="Figura blanca de abeja impresa y ensamblada" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
+  <img loading="lazy" decoding="async" src="{{ '/assets/img/impresion mano.jpeg' | relative_url }}" alt="Figura blanca de abeja impresa y ensamblada" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
   <div class="print3d-missing">Fotografía pendiente de subir: <code>IMG-20261020-WA0027.jpeg</code></div>
-  <figcaption>Resultado físico mostrado: abeja impresa en 3D, con sus componentes ensamblados.</figcaption>
+  <figcaption>Impresión del mismo archivo en diferente impresora.</figcaption>
 </figure>
 
 ## 2. Proyecto 2 — Casco de Halo diseñado por IA
