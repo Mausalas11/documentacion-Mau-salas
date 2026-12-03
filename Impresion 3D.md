@@ -130,9 +130,9 @@ Para la segunda figura utilicé una imagen de google donde se mostraba un casco 
 La imagen muestra un modelo del casco visto desde la mitad de la cara y cabeza y con IA, el programa logró reconstruirlo para completar la figura y así acercados mucho a un resultado muy cercano de un modelo completo hecho desde 0.
 
 <figure class="print3d-media print3d-wide">
-  <img loading="lazy" decoding="async" src="{{ '/assets/impresion3d/Etapa_5_modelo_completo.png' | relative_url }}" alt="Render de un gólem de cobre de apariencia cúbica, STL de 48 milímetros, generado con IA" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
+  <img loading="lazy" decoding="async" src="{{ '/assets/img/ia halo 1.jpeg' | relative_url }}" alt="Render de un gólem de cobre de apariencia cúbica, STL de 48 milímetros, generado con IA" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
   <div class="print3d-missing">Fotografía pendiente de subir: <code>Etapa_5_modelo_completo.png</code></div>
-  <figcaption>Modelo de gólem de cobre generado con IA, presentado como archivo STL de 48 mm.</figcaption>
+  <figcaption>Modelo generado en el programa makerworld.com.</figcaption>
 </figure>
 
 **Lo que aporta este método:** permite obtener con rapidez una propuesta tridimensional que después puede revisarse, ajustarse y prepararse para fabricación. Sin embargo, generar una figura no garantiza automáticamente que tenga tolerancias adecuadas, articulaciones funcionales o una geometría lista para imprimir.
