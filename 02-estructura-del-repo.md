@@ -98,7 +98,6 @@ void loop()
 
 ## 1_Salida Digital HIGH
 Link del video: [Práctica_01](https://youtu.be/FJojZjkytio)
-![Práctica_02](assets/img/Tarea_1/practicas/02.png)
 
 Aquí se configuró el indicador LED del arduino para que se mantenga encendido (HIGH).
 
@@ -118,7 +117,6 @@ void loop()
 ```
 ## 2_Salida Digital LOW
 Link del video: [Práctica_02](https://youtu.be/wHXoo0sqeSI)
-![Práctica_03](assets/img/Tarea_1/practicas/03.png)
 
 En ésta parte se configuró el indicador LED para que se mantuviera apagado (LOW).
 
@@ -138,7 +136,6 @@ void loop()
 ```
 ## 5_Salida digital protoboard
 Link del video: [Práctica_03](https://youtu.be/j1RQm0Jhgso)
-![Práctica_04](assets/img/Tarea_1/practicas/04.png)
 
 Aquí se programó el arduino para que el indicador LED tenga un retraso (delay) de 1 segundo.
 
@@ -161,7 +158,6 @@ void loop()
 ```
 ## 04 Led parpadeando
 Link del video: [Práctica_04](https://youtube.com/shorts/o_R1jhTqSz4?feature=share)
-![Práctica_05](assets/img/Tarea_1/practicas/05.png)
 
 Se programó el arduino para que el LED se encendiera y se apagara al encontrarse conectado directamente al arduino.
 
@@ -184,7 +180,6 @@ void loop()
 ```
 ##  7_Salida digital leds II
 Link del video: [Práctica_05](https://youtu.be/T-2o8AGpFiA)
-![Práctica_06](assets/img/Tarea_1/practicas/06.png)
 
 Se construyó un circuito con una resistencia de 220 ohmios para proteger al LED. A su vez, el código permitía que el LED parpadeara como en el ejercicio anterior.
 
@@ -212,7 +207,6 @@ void loop()
 ```
 ## 8_Salida digital display 7 segmentos
 Link del video: [Práctica_06](https://youtu.be/lGgnoD59rd8)
-![Práctica_07](assets/img/Tarea_1/practicas/07.png)
 
 Se expandió el circuito existente añadiendo un LED y resistencia adicional en paralelo, y el código permitía que parpadearan intermitentemente uno tras otro.
 
@@ -247,7 +241,6 @@ void loop()
 ```
 ## 9_Salida digital display 7 segmentos
 Link del video: [Práctica_07](https://youtu.be/Xsc4x0tpjGU)
-![Práctica_08](assets/img/Tarea_1/practicas/08.png)
 
 En escencia es el mismo circuito que el anterior, solo que el programa hace que los LEDs vayan a la misma frecuencia.
 
@@ -306,7 +299,6 @@ void loop()
 ```
 ## 10_Entrada digital boton
 Link del video: [Práctica_08](https://youtube.com/shorts/SAeVSAYpP9E?feature=share)
-![Práctica_09](assets/img/Tarea_1/practicas/09.png)
 
 Se hicieron las conexiones correspondientes al display de 7 segmentos para que mostrara el número 9. Esto gracias a que el código mandaba señales HIGH y LOW a los pines correspondientes del display.
 
@@ -329,7 +321,6 @@ void loop()
 ```
 ## 11_Entrada digital 2 botones
 Link del video: [Práctica_09](https://youtube.com/shorts/Y7xizQ8nPZ4?feature=share)
-![Práctica_10](assets/img/Tarea_1/practicas/10.png)
 
 Se hizo un programa para realizar una secuencia númerica del 1 al 3 (no se hicieron bien las conexiones).
 
@@ -356,7 +347,6 @@ void loop()
 ```
 ## 13_Entrada digital condicionales 2 botones
 Link del video: [Práctica_10](https://youtube.com/shorts/Urie1dr-ado?feature=share)
-![Práctica_11](assets/img/Tarea_1/practicas/11.png)
 
 Construimos un circuito en el que un botón permitía el flujo de corriente a un LED, siendo el estado del botón la condición lógica.
 
@@ -398,7 +388,6 @@ void loop()
 ```
 ## 14_Condicionales OR boton
 Link del video: [Práctica_11](https://youtube.com/shorts/70IjvkiYgEA?si=-nA852-QUETuvGfu)
-![Práctica_12](assets/img/Tarea_1/practicas/12.png)
 
 En escencia es la práctica anterior pero con dos botones.
 
@@ -432,7 +421,6 @@ void loop()
 ```
 ## 16_Contador leds
 Link del video: [Práctica_12](https://youtube.com/shorts/dIq9PnbIKa0?si=9ZR-143D5rwgODCg)
-![Práctica_13](assets/img/Tarea_1/practicas/13.png)
 
 Lo que hace este código es leer el estado del botón, en este caso cuando se pulsa, el arduino lee que se cumple la condición y enciende el LED, cuando no se cumple lo apaga.
 
@@ -504,7 +492,6 @@ void loop()
 ```
 ## 13 Entrada digital con condición (dos botones)
 Link del video: [Práctica_13](https://youtube.com/shorts/Z-R9o-GPFJ4?feature=share)
-![Práctica_14](assets/img/Tarea_1/practicas/14.png)
 
 Hace exactamente lo mismo que la práctica anterior pero con dos botones.
 
@@ -546,7 +533,6 @@ void loop()
 ```
 ## 14 Condición OR con botones
 Link del video: [Práctica_14](https://youtu.be/o2h5LZ-c8O4?si=dhnEtIeIUkV3ySDk)
-![Práctica_15](assets/img/Tarea_1/practicas/15.png)
 
 Se simuló una condición tipo OR en el código, haciendo que, si un botón **O** ambos estaban presionados, entonces el LED se encendía, si **ninguno** se encontraba presionado, entonces se apagaba.
 
@@ -580,7 +566,6 @@ void loop()
 ```
 ## 15 Condición AND con botones
 Link del video: [Práctica_15](https://youtu.be/9C4S-PpACxE?si=Ge16XWPBun8FxpHf)
-![Práctica_16](assets/img/Tarea_1/practicas/16.png)
 
 En este caso se simuló una compuerta tipo AND, siendo que la condición se cumple cuando **solo si** se presionan ambos botones..
 
@@ -614,7 +599,6 @@ void loop()
 ```
 ## 16 Contador LED
 Link del video: [Práctica_16](https://youtube.com/shorts/NrQ7xBSslOg?si=Xxj727TqrvCZ4foB)
-![Práctica_17](assets/img/Tarea_1/practicas/17.png)
 
 Se diseñó un circuito de LEDs en paralelo con la función de representar una cuenta, con un código que, por cada vez que se presionaba un botón, un LED adicional se iluminaba, y al llegar al máximo de LEDs iluminados, se reiniciaba la cuenta apagando todos los LEDs.
 
@@ -686,7 +670,6 @@ void loop()
 ```
 ## 17 Inicio Servo
 ![17](assets/img/Tarea_1/extra/17.jpg)
-![Práctica_18](assets/img/Tarea_1/practicas/18.png)
 
 Este programa hacía que, al conectar un servomotor al arduino, hacía que este tomara el valor inicial de 0° sin importar su posición.
 
@@ -713,7 +696,6 @@ void loop()
 ```
 ## 18 Posiciones Servo
 Link del video: [Práctica_18](https://youtube.com/shorts/r4xbcZfGzGU?feature=share)
-![Práctica_19](assets/img/Tarea_1/practicas/19.png)
 
 Con este código, se creó una secuencia de posiciones en las que el servomotor se colocaba cada segundo. Dicha secuencia se repite indefinidamente.
 
@@ -752,7 +734,6 @@ void loop()
 ```
 ## 19 Un servomotor con potenciómetro
 Link del video: [Práctica_19](https://youtube.com/shorts/Fi9dAzrovCQ?feature=share)
-![Práctica_20](assets/img/Tarea_1/practicas/20.png)
 
 Se diseñó un circuito que, dependiendo la corriente que permitiera pasar el potenciómetro, el servo tomaría valores de 0 a 180 grados. En el código se define una normalización de valores que se leen en la librería del servo de 0 a 5V.
 
@@ -789,7 +770,6 @@ void loop()
 ```
 ## 20 Dos servomotores con dos potenciómetros
 Link del video: [Práctica_21](https://youtu.be/ZUcOmecNfMw)
-![Práctica_22](assets/img/Tarea_1/practicas/22.png)
 
 Aquí, similar que en la práctica 19 se controlan dos servomotores utilizando un potenciómetro para cada uno.
 
