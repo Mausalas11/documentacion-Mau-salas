@@ -91,6 +91,32 @@ Se usaron los softwares correspondientes para cada impresora para dar los últim
   <figcaption>Impresión del mismo archivo en diferente impresora.</figcaption>
 </figure>
 
+#### Fotografías adicionales del resultado físico
+
+<div class="print3d-grid print3d-extra-grid">
+  <figure class="print3d-media print3d-slot">
+    <div class="print3d-upload-slot"><span class="print3d-slot-icon">＋</span><strong>Espacio para imagen 1</strong><small>Coloca aquí una fotografía adicional del resultado físico.</small></div>
+    <figcaption>Imagen adicional 1</figcaption>
+  </figure>
+  <figure class="print3d-media print3d-slot">
+    <div class="print3d-upload-slot"><span class="print3d-slot-icon">＋</span><strong>Espacio para imagen 2</strong><small>Coloca aquí una fotografía adicional del resultado físico.</small></div>
+    <figcaption>Imagen adicional 2</figcaption>
+  </figure>
+</div>
+
+#### Videos del proceso de impresión
+
+<div class="print3d-grid print3d-extra-grid">
+  <figure class="print3d-media print3d-slot">
+    <div class="print3d-upload-slot print3d-video-slot"><span class="print3d-slot-icon">▶</span><strong>Espacio para video 1</strong><small>Agrega aquí el archivo MP4 del proceso.</small></div>
+    <figcaption>Video del proceso 1</figcaption>
+  </figure>
+  <figure class="print3d-media print3d-slot">
+    <div class="print3d-upload-slot print3d-video-slot"><span class="print3d-slot-icon">▶</span><strong>Espacio para video 2</strong><small>Agrega aquí el archivo MP4 del proceso.</small></div>
+    <figcaption>Video del proceso 2</figcaption>
+  </figure>
+</div>
+
 ## 2. Proyecto 2 — Casco de Halo diseñado por IA
 
 Para la segunda figura utilicé una **imagen de google donde se mostraba un casco de Halo y lo puse en el programa de **. En vez de construir manualmente cada elemento de su geometría, el punto de partida fue un resultado producido por la herramienta.
@@ -149,5 +175,12 @@ Ambos enfoques pueden complementarse: la IA ayuda a explorar formas o acelerar p
 .print3d-media.print3d-unavailable .print3d-missing{display:flex}
 .print3d-video{max-width:800px;margin:22px auto 30px;text-align:center}
 .print3d-video video{display:block;width:100%;max-height:520px;border-radius:12px;background:#10151c}
+.print3d-extra-grid{margin:16px 0 28px}
+.print3d-slot{min-width:0}
+.print3d-upload-slot{min-height:210px;padding:22px 16px;border:2px dashed #8eb8c8;border-radius:12px;background:linear-gradient(145deg,#f2fbfd,#e7f4f8);color:#31596a;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;text-align:center}
+.print3d-upload-slot small{font-size:.85rem;color:#607985;line-height:1.45}
+.print3d-slot-icon{width:42px;height:42px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:#d7eef4;color:#087d98;font-size:1.6rem;font-weight:700}
+.print3d-video-slot{background:linear-gradient(145deg,#f4f7fb,#e8edf5);border-color:#9eacc5;color:#40516f}
+.print3d-video-slot .print3d-slot-icon{background:#dce4f2;color:#405b8b}
 @media(max-width:750px){.print3d-grid{grid-template-columns:1fr}.print3d-grid .print3d-media{max-width:100%}}
 </style>
