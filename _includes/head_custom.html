@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}?v=11">
+<link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}?v=12">
 <style>
   /* Encabezado compacto para que el nombre no se recorte en el ancho de la barra. */
   html body header.side-bar .site-header > a.site-title {
@@ -40,13 +40,14 @@
     white-space: nowrap !important;
   }
 
-  /* Una única regla de tipografía para todas las opciones del menú. */
-  html body header.side-bar nav#site-nav ul.nav-list li.nav-list-item > a.nav-list-link,
-  html body header.side-bar nav#site-nav ul.nav-list li.nav-list-item > a.nav-list-link:link,
-  html body header.side-bar nav#site-nav ul.nav-list li.nav-list-item > a.nav-list-link:visited,
-  html body header.side-bar nav#site-nav ul.nav-list li.nav-list-item > a.nav-list-link:hover,
-  html body header.side-bar nav#site-nav ul.nav-list li.nav-list-item > a.nav-list-link:focus,
-  html body header.side-bar nav#site-nav ul.nav-list li.nav-list-item > a.nav-list-link.active {
+  /* Forzar el mismo tamaño y peso en todos los enlaces del menú, también en el activo. */
+  html body header.side-bar #site-nav a.nav-list-link,
+  html body header.side-bar #site-nav a.nav-list-link:link,
+  html body header.side-bar #site-nav a.nav-list-link:visited,
+  html body header.side-bar #site-nav a.nav-list-link:hover,
+  html body header.side-bar #site-nav a.nav-list-link:focus,
+  html body header.side-bar #site-nav a.nav-list-link.active,
+  html body header.side-bar #site-nav li.nav-list-item > a {
     font-family: inherit !important;
     font-size: .9rem !important;
     font-weight: 400 !important;
