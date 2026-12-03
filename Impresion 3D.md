@@ -141,10 +141,10 @@ La imagen muestra un modelo del casco visto desde la mitad de la cara y cabeza y
   <div class="print3d-slot">
     <div class="print3d-upload-slot print3d-video-slot">
       <span class="print3d-slot-icon">▶</span>
-      <strong>Espacio para video</strong>
-      <small>Aquí se mostrará el video del Proyecto 2 cuando agregues el archivo.</small>
+      <strong>assets/img/impresion creality halo.mp4</strong>
+      <small>assets/img/impresion creality halo.mp4</small>
     </div>
-    <p class="print3d-media print3d-slot-caption">Video del proceso o resultado del casco de Halo.</p>
+    <p class="print3d-media print3d-slot-caption">Impresion del casco de Halo.</p>
   </div>
   <div class="print3d-slot">
     <div class="print3d-upload-slot">
