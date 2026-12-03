@@ -135,6 +135,27 @@ La imagen muestra un modelo del casco visto desde la mitad de la cara y cabeza y
   <figcaption>Modelo generado en el programa makerworld.com.</figcaption>
 </figure>
 
+#### Evidencia adicional del casco
+
+<div class="print3d-grid print3d-extra-grid">
+  <div class="print3d-slot">
+    <div class="print3d-upload-slot print3d-video-slot">
+      <span class="print3d-slot-icon">▶</span>
+      <strong>Espacio para video</strong>
+      <small>Aquí se mostrará el video del Proyecto 2 cuando agregues el archivo.</small>
+    </div>
+    <p class="print3d-media print3d-slot-caption">Video del proceso o resultado del casco de Halo.</p>
+  </div>
+  <div class="print3d-slot">
+    <div class="print3d-upload-slot">
+      <span class="print3d-slot-icon">+</span>
+      <strong>Espacio para fotografía</strong>
+      <small>Aquí se mostrará una fotografía adicional del Proyecto 2.</small>
+    </div>
+    <p class="print3d-media print3d-slot-caption">Fotografía del casco de Halo.</p>
+  </div>
+</div>
+
 **Lo que aporta este método:** permite obtener con rapidez una propuesta tridimensional que después puede revisarse, ajustarse y prepararse para fabricación. Sin embargo, generar una figura no garantiza automáticamente que tenga tolerancias adecuadas, articulaciones funcionales o una geometría lista para imprimir.
 
 En este caso, las imágenes compartidas documentan **el modelo digital del gólem**. No hay una fotografía de una impresión física del gólem, de modo que no lo presento como una pieza ya fabricada.
