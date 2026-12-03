@@ -1,52 +1,60 @@
-<link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}?v=10">
+<link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}?v=11">
 <style>
-  /* Encabezado: logotipo y nombre visibles juntos en todas las páginas. */
-  .side-bar .site-header .site-title {
+  /* Encabezado compacto para que el nombre no se recorte en el ancho de la barra. */
+  html body header.side-bar .site-header > a.site-title {
     display: flex !important;
     flex-direction: row !important;
     align-items: center !important;
     justify-content: flex-start !important;
-    gap: 12px !important;
+    gap: 9px !important;
+    width: 100% !important;
+    min-width: 0 !important;
     min-height: 58px !important;
+    overflow: visible !important;
     color: #fff !important;
-    font-size: 1.1rem !important;
-    line-height: 1.2 !important;
+    text-decoration: none !important;
     white-space: nowrap !important;
   }
-  .side-bar .site-header .site-title img.site-logo {
+  html body header.side-bar .site-header > a.site-title img.site-logo {
     display: block !important;
-    flex: 0 0 180px !important;
-    width: 180px !important;
-    height: 56px !important;
-    max-width: 180px !important;
-    max-height: 56px !important;
+    flex: 0 0 112px !important;
+    width: 112px !important;
+    min-width: 112px !important;
+    max-width: 112px !important;
+    height: 48px !important;
+    max-height: 48px !important;
     object-fit: contain !important;
     object-position: left center !important;
+    background: none !important;
   }
-  .side-bar .site-header .site-title .site-title-text {
-    display: inline-block !important;
+  html body header.side-bar .site-header > a.site-title .site-title-text {
+    display: block !important;
+    flex: 0 0 auto !important;
+    width: auto !important;
+    margin: 0 !important;
     color: #fff !important;
-    font-size: 1.1rem !important;
+    font-family: inherit !important;
+    font-size: .9rem !important;
     font-weight: 600 !important;
     line-height: 1.2 !important;
     white-space: nowrap !important;
   }
 
-  /* Misma tipografía en enlaces normales, activos, visitados y al pasar el cursor. */
-  html body .side-bar .nav-list .nav-list-item > a.nav-list-link,
-  html body .side-bar .nav-list .nav-list-item > a.nav-list-link:link,
-  html body .side-bar .nav-list .nav-list-item > a.nav-list-link:visited,
-  html body .side-bar .nav-list .nav-list-item > a.nav-list-link:hover,
-  html body .side-bar .nav-list .nav-list-item > a.nav-list-link:focus,
-  html body .side-bar .nav-list .nav-list-item > a.nav-list-link.active,
-  html body .side-bar nav .nav-list-link {
+  /* Una única regla de tipografía para todas las opciones del menú. */
+  html body header.side-bar nav#site-nav ul.nav-list li.nav-list-item > a.nav-list-link,
+  html body header.side-bar nav#site-nav ul.nav-list li.nav-list-item > a.nav-list-link:link,
+  html body header.side-bar nav#site-nav ul.nav-list li.nav-list-item > a.nav-list-link:visited,
+  html body header.side-bar nav#site-nav ul.nav-list li.nav-list-item > a.nav-list-link:hover,
+  html body header.side-bar nav#site-nav ul.nav-list li.nav-list-item > a.nav-list-link:focus,
+  html body header.side-bar nav#site-nav ul.nav-list li.nav-list-item > a.nav-list-link.active {
     font-family: inherit !important;
-    font-size: .95rem !important;
+    font-size: .9rem !important;
     font-weight: 400 !important;
     line-height: 1.4 !important;
     letter-spacing: normal !important;
+    text-transform: none !important;
+    transform: none !important;
     padding-top: .45rem !important;
     padding-bottom: .45rem !important;
-    transform: none !important;
   }
 </style>
