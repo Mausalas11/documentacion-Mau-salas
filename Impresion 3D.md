@@ -68,7 +68,9 @@ Después del modelado, el archivo se visualizó en un visor de modelos STL. Esta
 
 ### 1.5 Impresión 3D y resultado físico
 
-Una vez preparado el diseño, se llevó a una **impresora 3D Creality**. Las fotografías registran el proceso de impresión y las piezas obtenidas. Como sucede con cualquier pieza impresa, el resultado físico sirve para revisar los ajustes, la definición de los detalles y la unión de las partes.
+Una vez preparado el diseño, se llevó a una **impresora 3D Creality** y una **Bmabu lab A1**. Las fotografías registran el proceso de impresión y las piezas obtenidas. Como sucede con cualquier pieza impresa, el resultado físico sirve para revisar los ajustes, la definición de los detalles y la unión de las partes.
+
+Se usaron los softwares correspondientes para cada impresora para dar los últimos ajustes antes de imprimir y colocar los soportes para las piezas.
 
 <div class="print3d-grid">
 <figure class="print3d-media">
