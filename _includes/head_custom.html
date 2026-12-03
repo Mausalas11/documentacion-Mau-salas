@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}?v=12">
+<link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}?v=13">
 <style>
   /* Encabezado compacto para que el nombre no se recorte en el ancho de la barra. */
   html body header.side-bar .site-header > a.site-title {
@@ -57,5 +57,27 @@
     transform: none !important;
     padding-top: .45rem !important;
     padding-bottom: .45rem !important;
+  }
+
+  /* La página de inicio (Autobiografía) recibe un estilo de activación distinto.
+     Igualar explícitamente todos los enlaces, incluido el enlace raíz. */
+  html body .side-bar .site-nav a,
+  html body .side-bar .site-nav a:link,
+  html body .side-bar .site-nav a:visited,
+  html body .side-bar .site-nav a:hover,
+  html body .side-bar .site-nav a:focus,
+  html body .side-bar .site-nav a.active,
+  html body .side-bar .site-nav a[href="/documentacion-Mau-salas/"],
+  html body .side-bar .site-nav a[href="/documentacion-Mau-salas"] {
+    font-size: .9rem !important;
+    font-weight: 400 !important;
+    line-height: 1.4 !important;
+    letter-spacing: normal !important;
+    font-variation-settings: normal !important;
+    transform: none !important;
+  }
+  html body .side-bar .site-nav a * {
+    font-size: inherit !important;
+    font-weight: inherit !important;
   }
 </style>
