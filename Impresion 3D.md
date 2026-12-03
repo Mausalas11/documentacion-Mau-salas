@@ -99,8 +99,8 @@ Se usaron los softwares correspondientes para cada impresora para dar los últim
     <figcaption>Resultado impresora Bambu Lab</figcaption>
   </figure>
   <figure class="print3d-media print3d-slot">
-    <div class="print3d-upload-slot"><span class="print3d-slot-icon">＋</span><strong>Espacio para imagen 2</strong><small>Coloca aquí una fotografía adicional del resultado físico.</small></div>
-    <figcaption>Imagen adicional 2</figcaption>
+    <div class="print3d-upload-slot"><span class="print3d-slot-icon">＋</span><strong>/assets/img/resultado creality.jpeg</strong><small>/assets/img/resultado creality.jpeg</small></div>
+    <figcaption>Resultado impresora 3D Creality</figcaption>
   </figure>
 </div>
 
