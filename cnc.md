@@ -226,7 +226,6 @@ La construcción de esta CNC permite relacionar **diseño mecánico, fabricació
 
 El siguiente objetivo será integrar el control de los tres ejes y adaptar el lápiz 3D para formar figuras mediante trayectorias y capas de filamento. Los resultados de funcionamiento se añadirán una vez que se hayan probado.
 
-**Autor:** Leonardo García Contreras  
 **Área:** Ingeniería en Mecatrónica · diseño mecánico · electrónica · impresión 3D  
 **Estado:** proyecto en desarrollo.
 
