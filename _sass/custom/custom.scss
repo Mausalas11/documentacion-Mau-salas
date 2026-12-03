@@ -1,25 +1,8 @@
-/* One small IBERO logo beside the original site title. */
-.side-bar .site-title {
-  display: flex !important;
-  align-items: center;
-  gap: 10px;
-  color: #fff !important;
-}
-.side-bar .site-title .site-logo,
-.side-bar .site-title img,
-.side-bar .site-header .site-logo {
-  display: none !important;
-}
-.side-bar .site-title::before {
-  content: "" !important;
-  display: block !important;
-  flex: 0 0 58px;
-  width: 58px;
-  height: 40px;
-  background: url(assets/img/logotipo.png) center / contain no-repeat !important;
-}
+/* Sidebar appearance */
 .side-bar, .side-bar .site-header { background-color: #008EAD !important; }
 .page-content { background-color: #F3FCFE; }
 a, a:visited { color: #007F9B; }
 a:hover { color: #00596D; }
 .side-bar .nav-list-link, .side-bar .site-footer, .side-bar .site-footer a { color: #fff !important; }
+.side-bar .nav-list-link { font-size: 1.2rem !important; line-height: 1.5 !important; padding-top: .65rem !important; padding-bottom: .65rem !important; }
+.side-bar .site-title .site-logo, .side-bar .site-title img { display: block !important; max-width: 180px !important; max-height: 64px !important; object-fit: contain !important; }
