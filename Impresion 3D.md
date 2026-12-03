@@ -125,9 +125,9 @@ Se usaron dos softwares diferentes correspondientes para cada impresora para dar
 
 ## 2. Proyecto 2 — Casco de Halo diseñado por IA
 
-Para la segunda figura utilicé una **imagen de google donde se mostraba un casco de Halo y lo puse en el programa de **. En vez de construir manualmente cada elemento de su geometría, el punto de partida fue un resultado producido por la herramienta.
+Para la segunda figura utilicé una imagen de google donde se mostraba un casco de Halo y lo puse en el programa de https://makerworld.com. En vez de construir manualmente cada elemento de su geometría, el punto de partida fue un resultado producido por la herramienta de IA.
 
-La imagen muestra un modelo de estilo cúbico, con cabeza, cuerpo, brazos, piernas y un elemento superior característico. El archivo se presenta como **STL de 48 mm** en la evidencia compartida.
+La imagen muestra un modelo del casco visto desde la mitad de la cara y cabeza y con IA, el programa logró reconstruirlo para completar la figura y así acercados mucho a un resultado muy cercano de un modelo completo hecho desde 0.
 
 <figure class="print3d-media print3d-wide">
   <img loading="lazy" decoding="async" src="{{ '/assets/impresion3d/Etapa_5_modelo_completo.png' | relative_url }}" alt="Render de un gólem de cobre de apariencia cúbica, STL de 48 milímetros, generado con IA" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
@@ -163,9 +163,6 @@ Por eso, la IA puede ser una **herramienta de apoyo al diseño**, pero no reempl
 La práctica permitió comparar dos maneras de desarrollar una figura 3D. En la **abeja**, el mayor aprendizaje estuvo en el modelado propio, la organización del ensamble y el paso del archivo digital a una pieza física. En el **gólem**, la experiencia consistió en utilizar IA para obtener un modelo tridimensional y reconocer la necesidad de evaluar su geometría antes de fabricar.
 
 Ambos enfoques pueden complementarse: la IA ayuda a explorar formas o acelerar propuestas, mientras que el diseño manual permite ajustar con precisión las piezas cuando se requiere un montaje funcional.
-
-**Autor:** Leonardo García Contreras  
-**Área:** Ingeniería en Mecatrónica · CAD · impresión 3D · inteligencia artificial
 
 <style>
 .print3d-labels{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 25px}
