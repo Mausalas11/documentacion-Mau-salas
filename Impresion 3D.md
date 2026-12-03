@@ -149,8 +149,8 @@ La imagen muestra un modelo del casco visto desde la mitad de la cara y cabeza y
   <div class="print3d-slot">
     <div class="print3d-upload-slot">
       <span class="print3d-slot-icon">+</span>
-      <strong>Espacio para fotografía</strong>
-      <small>Aquí se mostrará una fotografía adicional del Proyecto 2.</small>
+      <strong>assets/img/resultado casco.jpeg</strong>
+      <small>assets/img/resultado casco.jpeg</small>
     </div>
     <p class="print3d-media print3d-slot-caption">Fotografía del casco de Halo.</p>
   </div>
