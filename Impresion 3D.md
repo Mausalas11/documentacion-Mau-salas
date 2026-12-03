@@ -76,12 +76,12 @@ Se usaron los softwares correspondientes para cada impresora para dar los últim
 <figure class="print3d-media">
   <img loading="lazy" decoding="async" src="{{ '/assets/img/software bambu.png' | relative_url }}" alt="Software 3D Creality para iniciar con la impresión y colocación de soportes" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
   <div class="print3d-missing">Fotografía pendiente de subir: <code>IMG_20261020_152254.jpg</code></div>
-  <figcaption>oftware 3D Creality para iniciar con la impresión y colocación de soportes.</figcaption>
+  <figcaption>Software 3D de Bmabulab para iniciar con la impresión y colocación de soportes.</figcaption>
 </figure>
 <figure class="print3d-media">
-  <img loading="lazy" decoding="async" src="{{ '/assets/impresion3d/IMG-20261020-WA0025.jpeg' | relative_url }}" alt="Varias piezas blancas impresas en la plataforma de la impresora Creality" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
+  <img loading="lazy" decoding="async" src="{{ '/assets/img/software creality mano.png' | relative_url }}" alt="Software 3D Creality para iniciar con la impresión y colocación de soportes" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
   <div class="print3d-missing">Fotografía pendiente de subir: <code>IMG-20261020-WA0025.jpeg</code></div>
-  <figcaption>Piezas impresas sobre la base de fabricación.</figcaption>
+  <figcaption>Software 3D Creality para iniciar con la impresión y colocación de soportes.</figcaption>
 </figure>
 </div>
 
