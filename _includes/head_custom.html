@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}?v=8">
+<link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}?v=9">
 <style>
   /* Header and navigation overrides loaded globally on every page. */
   .side-bar .site-title {
@@ -21,6 +21,17 @@
     background-position: left center !important;
     background-repeat: no-repeat !important;
     background-size: contain !important;
+  }
+
+  .side-bar .site-title::after {
+    content: "Portafolio" !important;
+    display: block !important;
+    margin-left: 12px !important;
+    color: #fff !important;
+    font-size: 1.1rem !important;
+    font-weight: 600 !important;
+    line-height: 1.2 !important;
+    white-space: nowrap !important;
   }
   .side-bar .nav-list .nav-list-item > a.nav-list-link,
   .side-bar nav .nav-list-link,
