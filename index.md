@@ -11,7 +11,7 @@ nav_order: 1
     <img class="bio-photo" src="{{ '/assets/img/yomau.jpeg' | relative_url }}" alt="Fotografía de Mauricio Salas Espinosa">
     <a class="bio-instagram" href="https://www.instagram.com/mausalase11/" target="_blank" rel="noopener noreferrer">📷 Instagram: @mausalase11</a>
     <div class="bio-image-slots" style="display:grid;grid-template-columns:minmax(0,1fr);gap:16px;width:100%;margin-top:12px;">
-      <div class="bio-image-slot" style="box-sizing:border-box;width:100%;min-width:0;height:260px;overflow:hidden;border:2px solid #009FC2;border-radius:12px;background:#F3FCFE;"><img src="{{ '/assets/img/yo americano.jpeg' | relative_url }}" alt="Mauricio jugando fútbol americano" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center;"></div>
+      <div class="bio-image-slot" style="box-sizing:border-box;width:100%;min-width:0;height:340px;overflow:hidden;border:2px solid #009FC2;border-radius:12px;background:#F3FCFE;"><img src="{{ '/assets/img/yo americano.jpeg' | relative_url }}" alt="Mauricio jugando fútbol americano" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center;"></div>
       <div class="bio-image-slot" style="box-sizing:border-box;width:100%;min-width:0;height:260px;overflow:hidden;border:2px solid #009FC2;border-radius:12px;background:#F3FCFE;"><img src="{{ '/assets/img/yo moto.jpeg' | relative_url }}" alt="Mauricio con su moto" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center;"></div>
     </div>
   </div>
