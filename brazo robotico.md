@@ -270,4 +270,71 @@ Se realizaron varias pruebas para verificar que ninguna articulación forzara el
 
 # Evidencia fotográfica
 
-<img class="media-frame" 
+## Diseño y corte de piezas del robot
+
+En esta etapa se muestran algunas evidencias del diseño, preparación y fabricación de las piezas que dieron forma a la estructura del brazo robótico.
+
+<div class="robot-evidence-grid robot-photo-grid">
+  <figure class="robot-media-card">
+    <img loading="lazy" decoding="async" src="{{ '/assets/img/corte de piezas robot.jpeg' | relative_url }}" alt="Proceso de corte de las piezas del brazo robótico">
+    <figcaption>Diseño y corte de las piezas del robot.</figcaption>
+  </figure>
+  <figure class="robot-media-card">
+    <img loading="lazy" decoding="async" src="{{ '/assets/img/piezas robot.jpeg' | relative_url }}" alt="Piezas fabricadas para construir el brazo robótico">
+    <figcaption>Piezas fabricadas para el ensamble.</figcaption>
+  </figure>
+  <figure class="robot-media-card">
+    <img loading="lazy" decoding="async" src="{{ '/assets/img/avance robot.jpeg' | relative_url }}" alt="Avance del montaje de la estructura del brazo robótico">
+    <figcaption>Avance del montaje de la estructura.</figcaption>
+  </figure>
+  <figure class="robot-media-card">
+    <img loading="lazy" decoding="async" src="{{ '/assets/img/arduino robot.jpeg' | relative_url }}" alt="Conexiones electrónicas y Arduino del brazo robótico">
+    <figcaption>Conexiones electrónicas y control con Arduino.</figcaption>
+  </figure>
+</div>
+
+## Funcionamiento del robot
+
+El brazo robótico **cumplió todos los objetivos solicitados** durante las pruebas de funcionamiento. Se comprobó que el sistema podía realizar las siguientes tareas:
+
+- **Sostener la pelota durante 3 segundos**, manteniéndola sujeta con la pinza.
+- **Recoger la pelota del suelo**, coordinando los movimientos de sus articulaciones.
+- **Pasarle la pelota a otro robot**, realizando el movimiento de entrega y transferencia.
+
+A continuación se presentan tres videos que muestran las pruebas realizadas para comprobar el funcionamiento del robot.
+
+<div class="robot-evidence-grid robot-video-grid">
+  <figure class="robot-media-card robot-video-card">
+    <video controls playsinline preload="metadata">
+      <source src="{{ '/assets/img/3 seg robot.mp4' | relative_url }}" type="video/mp4">
+      Tu navegador no puede reproducir este video.
+    </video>
+    <figcaption>Prueba de agarre: sostener la pelota durante 3 segundos.</figcaption>
+  </figure>
+  <figure class="robot-media-card robot-video-card">
+    <video controls playsinline preload="metadata">
+      <source src="{{ '/assets/img/revoger robot.mp4' | relative_url }}" type="video/mp4">
+      Tu navegador no puede reproducir este video.
+    </video>
+    <figcaption>Prueba de recolección: recoger la pelota del suelo.</figcaption>
+  </figure>
+  <figure class="robot-media-card robot-video-card">
+    <video controls playsinline preload="metadata">
+      <source src="{{ '/assets/img/pase robot.mp4' | relative_url }}" type="video/mp4">
+      Tu navegador no puede reproducir este video.
+    </video>
+    <figcaption>Prueba de transferencia: pasar la pelota a otro robot.</figcaption>
+  </figure>
+</div>
+
+<style>
+.robot-evidence-grid{display:grid;gap:18px;margin:20px 0 30px}
+.robot-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.robot-video-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.robot-media-card{min-width:0;margin:0;padding:12px;border:1px solid #d7dce1;border-radius:13px;background:#fff;box-shadow:0 2px 9px rgba(0,0,0,.05);display:flex;flex-direction:column;gap:10px}
+.robot-media-card img{display:block;width:100%;height:260px;object-fit:contain;border-radius:8px;background:#f2f5f7}
+.robot-media-card video{display:block;width:100%;height:220px;object-fit:contain;border-radius:8px;background:#111}
+.robot-media-card figcaption{font-size:.9rem;line-height:1.5;color:#596873;text-align:center;margin-top:auto}
+@media(max-width:850px){.robot-video-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.robot-photo-grid,.robot-video-grid{grid-template-columns:1fr}.robot-media-card img{height:auto;max-height:420px}.robot-media-card video{height:auto;max-height:300px}}
+</style>
