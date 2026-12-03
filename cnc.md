@@ -228,6 +228,18 @@ El siguiente objetivo será integrar el control de los tres ejes y adaptar el l�
 **Área:** Ingeniería en Mecatrónica · diseño mecánico · electrónica · impresión 3D  
 **Estado:** proyecto en desarrollo.
 
+
+## Resultado final
+
+A continuación se presenta el video del resultado final del proyecto CNC.
+
+<div class="cnc-video">
+  <video controls playsinline preload="metadata">
+    <source src="{{ '/assets/videos/resultado-final-cnc.mp4' | relative_url }}" type="video/mp4">
+    Tu navegador no puede reproducir este video.
+  </video>
+</div>
+
 <style>
 .cnc-tags{display:flex;flex-wrap:wrap;gap:9px;margin:12px 0 24px}
 .cnc-tags span{font-size:.81rem;padding:5px 11px;border:1px solid #bed0d7;border-radius:50px;background:#eef4f6;color:#46616a}
@@ -248,4 +260,8 @@ El siguiente objetivo será integrar el control de los tres ejes y adaptar el l�
 .cnc-workflow div{padding:13px 15px;border:1px solid #cbd9df;border-radius:8px;background:#f4f8fa}
 .cnc-workflow strong{display:block;color:#354d5a;margin-bottom:4px}
 .cnc-workflow span{font-size:.85rem;color:#55656f}
+
+.cnc-video{max-width:900px;width:100%;margin:18px auto 30px}
+.cnc-video video{display:block;width:100%;height:auto;max-height:620px;background:#111;border:1px solid #d7e0e5;border-radius:12px}
+@media(max-width:650px){.cnc-video video{max-height:none}}
 </style>
