@@ -28,10 +28,17 @@ nav_order: 1
     También una pasión mía son las motos y los motores, ya que desde pequeño tuve la oportunidad de tener mi primera moto y desde ahí el sentimiento que me generan las motos es inexplicable porque siempre encuentro calma.</p>
 
     <h3>Mis metas a futuro</h3>
-    <p><em>Escribe aquí cuáles son tus objetivos personales, académicos y profesionales, y qué te gustaría lograr más adelante.</em></p>
+    <p><em>Mis principales metas a corto plazo son: disfrutar esta etapa de mi vida al máximo en conjunto con aprender lo más posible para así poder enamorarme más de mi carrera y vivir de esto durante toda mi vida sin sentir que no es lo mío o no me gusta porque mi principal objetivo es ser feliz en la vida y poder decir que cada dia que pase lo disfruto y lo vivi como yo quise.</em></p>
 
     <h3>Mis fortalezas y áreas en las que quiero mejorar</h3>
-    <p><em>Escribe aquí cuáles consideras que son tus principales fortalezas y qué habilidades o aspectos te gustaría seguir desarrollando.</em></p>
+    <p><em>Mis principales fortalezas son:
+    -Empatia
+    -Resliencia
+    -Busco ayudar a las personas
+    -Muy observador y analitico
+    -Una persona muy realista
+    -Respondo rápido a las adversidades.
+    Pero mis areas de mejoras podria ser en aprender a confiar un poco mas en la gente ya que llego a ser muy deconfiado y tambien aprender a no ser tan rencoroso por que en ciertos casos lo llego a ser un poco.</em></p>
   </div>
 </div>
 
