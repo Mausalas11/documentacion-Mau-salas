@@ -277,11 +277,11 @@ En esta etapa se muestran algunas evidencias del diseño, preparación y fabrica
 <div class="robot-evidence-grid robot-photo-grid">
   <figure class="robot-media-card">
     <img loading="lazy" decoding="async" src="{{ '/assets/img/corte de piezas robot.jpeg' | relative_url }}" alt="Proceso de corte de las piezas del brazo robótico">
-    <figcaption>Diseño y corte de las piezas del robot.</figcaption>
+    <figcaption>Piezas fabricadas para el enamble.</figcaption>
   </figure>
   <figure class="robot-media-card">
     <img loading="lazy" decoding="async" src="{{ '/assets/img/piezas robot.jpeg' | relative_url }}" alt="Piezas fabricadas para construir el brazo robótico">
-    <figcaption>Piezas fabricadas para el ensamble.</figcaption>
+    <figcaption>Diseño y corte de las piezas del robot.</figcaption>
   </figure>
   <figure class="robot-media-card">
     <img loading="lazy" decoding="async" src="{{ '/assets/img/avance robot.jpeg' | relative_url }}" alt="Avance del montaje de la estructura del brazo robótico">
