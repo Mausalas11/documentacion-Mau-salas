@@ -15,10 +15,12 @@ nav_order: 1
     <h2>Acerca de mí</h2>
 
     <h3>Quién soy y dónde estudio</h3>
-    <p>Mi nombre es Mauricio Salas Espinosa, nacido en CDMX y actualmente me dedicó a ser estudiante de tiempo completó en la Universidad Iberoamericana de la CDMX, cursando la carrera de ingeniería en mecatróncia y sistemas ciberfísicos.</p>
+    <p>Mi nombre es Mauricio Salas Espinosa hijo menor de una familia de 4 integrantes, nacido en CDMX y actualmente me dedicó a ser estudiante de tiempo completó en la Universidad Iberoamericana de la CDMX, cursando la carrera de ingeniería en mecatróncia y sistemas ciberfísicos, soy una persona muy responsable y comprometida ya que desde pequeño se me inculco el valor de las cosas y oportunidades debido a que desde pequeño entrené fútbol americano donde me enseñaron estás cosas y la importancia de la diciplina y orden.</p>
 
     <h3>Mi experiencia previa</h3>
-    <p><em>Escribe aquí sobre tus experiencias académicas, proyectos, actividades o conocimientos que hayas adquirido anteriormente.</em></p>
+    <p><em>La primaria la curse en el colegio Xinaxtli, escuela que es muy pequeña pero que gracias a eso me ayudo a formar grandes lazos con mis profesores y compañeros haciendo que mi estancia ahi, fuera muy benefactoria para mi desarrollo al convivir con la mimsa gente por tantos años, aprendimos a como llevar una amistades sanas.
+    La secundaria y preparatoria la curse en el colegio Moderno Tepeyac que al igual que mi anterior escala es algo pequeña. pero esto no le quita lo buena escuela que es, ya que me dio unas bases muy sólidas en diferentes ámbitos, desde modelado 3D, certificaciones de Cambridge, Cursos para aprender a usar la IA y bases muy fuertes en matemáticas al contar con Área 1 que se especializa en ingenierias.
+    También es imposible no mencionar mis años de futbol americano, ya que para mí fue más que un deporte, fue lo primero que me impulso a querer mejorar en todo y me dio enseñanzas y amigos de todo tipo que estoy seguro de que no mucha gente tiene y por es muy especial y tan valioso mi paso por el futbol americano.</em></p>
 
     <h3>Mis intereses y hobbies</h3>
     <p>Aparte de la pasión por la tecnología soy alguien muy activó, ya que toda mi vida practiqué fútbol americano y es el deporte que amó, pero por el moemento no puedo continuar asi que decidí entrar al equipo representativo de flag football de la Universidad.</p>
