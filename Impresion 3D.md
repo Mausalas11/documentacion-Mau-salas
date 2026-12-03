@@ -72,6 +72,8 @@ Una vez preparado el diseño, se llevó a una **impresora 3D Creality** y una **
 
 Se usaron dos softwares diferentes correspondientes para cada impresora para dar los últimos ajustes antes de imprimir y colocar los soportes para las piezas ya que también la intención era comparar dos impresoras diferentes para poder revisar los posibles cambios que hay entre softwares y calidades de impresión. 
 
+Es **importante** que al modelar u obtener un modelo 3D lo tenemos que exportar en formato **stl** para poder ponerlo dentro de los softwares y ya de los softwares lo tenemos que convertir en archivos **Gcode**.
+
 <div class="print3d-grid">
 <figure class="print3d-media">
   <img loading="lazy" decoding="async" src="{{ '/assets/img/software bambu.png' | relative_url }}" alt="Software 3D Creality para iniciar con la impresión y colocación de soportes" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
