@@ -23,8 +23,9 @@ nav_order: 1
     También es imposible no mencionar mis años de futbol americano, ya que para mí fue más que un deporte, fue lo primero que me impulso a querer mejorar en todo y me dio enseñanzas y amigos de todo tipo que estoy seguro de que no mucha gente tiene y por es muy especial y tan valioso mi paso por el futbol americano.</em></p>
 
     <h3>Mis intereses y hobbies</h3>
-    <p>Aparte de la pasión por la tecnología soy alguien muy activó, ya que toda mi vida practiqué fútbol americano y es el deporte que amó, pero por el moemento no puedo continuar asi que decidí entrar al equipo representativo de flag football de la Universidad.</p>
-    <p>Otras de mis pasiones son los videojuegos, que los eh amado desde muy pequeño y han estado presentes en toda mi niñez.</p>
+    <p>Aparte de la pasión por la tecnología soy alguien muy activó, ya que toda mi vida practiqué deporte, por lo que decidi entrar al equipo representativo de flag football de la Universidad para represntarlos en las competencias de CONADEIP e INTERSUJ.</p>
+    <p>Otras de mis pasiones son los videojuegos, que los eh amado desde muy pequeño y han estado presentes en toda mi niñez, acompañándome a mi y a mis amigos por mucho tiempo ayudando a que nos juntáramos solo para jugar un pooc.
+    También una pasión mía son las motos y los motores, ya que desde pequeño tuve la oportunidad de tener mi primera moto y desde ahí el sentimiento que me generan las motos es inexplicable porque siempre encuentro calma.</p>
 
     <h3>Mis metas a futuro</h3>
     <p><em>Escribe aquí cuáles son tus objetivos personales, académicos y profesionales, y qué te gustaría lograr más adelante.</em></p>
