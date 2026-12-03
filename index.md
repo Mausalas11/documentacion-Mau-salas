@@ -18,9 +18,9 @@ nav_order: 1
     <p>Mi nombre es Mauricio Salas Espinosa hijo menor de una familia de 4 integrantes, nacido en CDMX y actualmente me dedicó a ser estudiante de tiempo completó en la Universidad Iberoamericana de la CDMX, cursando la carrera de ingeniería en mecatróncia y sistemas ciberfísicos, soy una persona muy responsable y comprometida ya que desde pequeño se me inculco el valor de las cosas y oportunidades debido a que desde pequeño entrené fútbol americano donde me enseñaron estás cosas y la importancia de la diciplina y orden.</p>
 
     <h3>Mi experiencia previa</h3>
-    <p><em>La primaria la curse en el colegio Xinaxtli, escuela que es muy pequeña pero que gracias a eso me ayudo a formar grandes lazos con mis profesores y compañeros haciendo que mi estancia ahi, fuera muy benefactoria para mi desarrollo al convivir con la mimsa gente por tantos años, aprendimos a como llevar una amistades sanas.
+    <p>La primaria la curse en el colegio Xinaxtli, escuela que es muy pequeña pero que gracias a eso me ayudo a formar grandes lazos con mis profesores y compañeros haciendo que mi estancia ahi, fuera muy benefactoria para mi desarrollo al convivir con la mimsa gente por tantos años, aprendimos a como llevar una amistades sanas.
     La secundaria y preparatoria la curse en el colegio Moderno Tepeyac que al igual que mi anterior escala es algo pequeña. pero esto no le quita lo buena escuela que es, ya que me dio unas bases muy sólidas en diferentes ámbitos, desde modelado 3D, certificaciones de Cambridge, Cursos para aprender a usar la IA y bases muy fuertes en matemáticas al contar con Área 1 que se especializa en ingenierias.
-    También es imposible no mencionar mis años de futbol americano, ya que para mí fue más que un deporte, fue lo primero que me impulso a querer mejorar en todo y me dio enseñanzas y amigos de todo tipo que estoy seguro de que no mucha gente tiene y por es muy especial y tan valioso mi paso por el futbol americano.</em></p>
+    También es imposible no mencionar mis años de futbol americano, ya que para mí fue más que un deporte, fue lo primero que me impulso a querer mejorar en todo y me dio enseñanzas y amigos de todo tipo que estoy seguro de que no mucha gente tiene y por es muy especial y tan valioso mi paso por el futbol americano.</p>
 
     <h3>Mis intereses y hobbies</h3>
     <p>Aparte de la pasión por la tecnología soy alguien muy activó, ya que toda mi vida practiqué deporte, por lo que decidi entrar al equipo representativo de flag football de la Universidad para represntarlos en las competencias de CONADEIP e INTERSUJ.</p>
@@ -28,17 +28,19 @@ nav_order: 1
     También una pasión mía son las motos y los motores, ya que desde pequeño tuve la oportunidad de tener mi primera moto y desde ahí el sentimiento que me generan las motos es inexplicable porque siempre encuentro calma.</p>
 
     <h3>Mis metas a futuro</h3>
-    <p><em>Mis principales metas a corto plazo son: disfrutar esta etapa de mi vida al máximo en conjunto con aprender lo más posible para así poder enamorarme más de mi carrera y vivir de esto durante toda mi vida sin sentir que no es lo mío o no me gusta porque mi principal objetivo es ser feliz en la vida y poder decir que cada dia que pase lo disfruto y lo vivi como yo quise.</em></p>
+    <p>Mis principales metas a corto plazo son: disfrutar esta etapa de mi vida al máximo en conjunto con aprender lo más posible para así poder enamorarme más de mi carrera y vivir de esto durante toda mi vida sin sentir que no es lo mío o no me gusta porque mi principal objetivo es ser feliz en la vida y poder decir que cada dia que pase lo disfruto y lo vivi como yo quise.</p>
 
     <h3>Mis fortalezas y áreas en las que quiero mejorar</h3>
-    <p><em>Mis principales fortalezas son:
-    -Empatia
-    -Resliencia
-    -Busco ayudar a las personas
-    -Muy observador y analitico
-    -Una persona muy realista
-    -Respondo rápido a las adversidades.
-    Pero mis areas de mejoras podria ser en aprender a confiar un poco mas en la gente ya que llego a ser muy deconfiado y tambien aprender a no ser tan rencoroso por que en ciertos casos lo llego a ser un poco.</em></p>
+    <p>Mis principales fortalezas son:</p>
+    <ul>
+      <li>Empatía</li>
+      <li>Resiliencia</li>
+      <li>Busco ayudar a las personas</li>
+      <li>Muy observador y analítico</li>
+      <li>Una persona muy realista</li>
+      <li>Respondo rápido a las adversidades</li>
+    </ul>
+    <p>Mis áreas de mejora podrían ser aprender a confiar un poco más en la gente, ya que llego a ser muy desconfiado, y también aprender a no ser tan rencoroso porque en ciertos casos llego a serlo un poco.</p>
   </div>
 </div>
 
