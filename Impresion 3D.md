@@ -150,7 +150,9 @@ La imagen muestra un modelo del casco visto desde la mitad de la cara y cabeza y
     <div class="print3d-missing">No se pudo cargar la fotografía: <code>assets/img/resultado casco.jpeg</code></div>
     <figcaption>Fotografía del resultado del casco de Halo.</figcaption>
   </figure>
-</div>**Lo que aporta este método:** permite obtener con rapidez una propuesta tridimensional que después puede revisarse, ajustarse y prepararse para fabricación. Sin embargo, generar una figura no garantiza automáticamente que tenga tolerancias adecuadas, articulaciones funcionales o una geometría lista para imprimir.
+</div>
+
+**Lo que aporta este método:** permite obtener con rapidez una propuesta tridimensional que después puede revisarse, ajustarse y prepararse para fabricación. Sin embargo, generar una figura no garantiza automáticamente que tenga tolerancias adecuadas, articulaciones funcionales o una geometría lista para imprimir.
 
 En este caso, las imágenes compartidas documentan **el modelo digital del gólem**. No hay una fotografía de una impresión física del gólem, de modo que no lo presento como una pieza ya fabricada.
 
