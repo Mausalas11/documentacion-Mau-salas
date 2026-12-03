@@ -1,45 +1,52 @@
-<link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}?v=9">
+<link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}?v=10">
 <style>
-  /* Header and navigation overrides loaded globally on every page. */
-  .side-bar .site-title {
+  /* Encabezado: logotipo y nombre visibles juntos en todas las páginas. */
+  .side-bar .site-header .site-title {
     display: flex !important;
+    flex-direction: row !important;
     align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 12px !important;
     min-height: 58px !important;
+    color: #fff !important;
+    font-size: 1.1rem !important;
+    line-height: 1.2 !important;
+    white-space: nowrap !important;
   }
-  .side-bar .site-title .site-logo,
-  .side-bar .site-header .site-logo {
-    display: none !important;
-    background: none !important;
-  }
-  .side-bar .site-title::before {
-    content: "" !important;
+  .side-bar .site-header .site-title img.site-logo {
     display: block !important;
     flex: 0 0 180px !important;
     width: 180px !important;
     height: 56px !important;
-    background-image: url("{{ '/assets/img/logotipo.png' | relative_url }}") !important;
-    background-position: left center !important;
-    background-repeat: no-repeat !important;
-    background-size: contain !important;
+    max-width: 180px !important;
+    max-height: 56px !important;
+    object-fit: contain !important;
+    object-position: left center !important;
   }
-
-  .side-bar .site-title::after {
-    content: "Portafolio" !important;
-    display: block !important;
-    margin-left: 12px !important;
+  .side-bar .site-header .site-title .site-title-text {
+    display: inline-block !important;
     color: #fff !important;
     font-size: 1.1rem !important;
     font-weight: 600 !important;
     line-height: 1.2 !important;
     white-space: nowrap !important;
   }
-  .side-bar .nav-list .nav-list-item > a.nav-list-link,
-  .side-bar nav .nav-list-link,
-  .side-bar .nav-list-link,
-  .side-bar .nav-list-link:visited {
+
+  /* Misma tipografía en enlaces normales, activos, visitados y al pasar el cursor. */
+  html body .side-bar .nav-list .nav-list-item > a.nav-list-link,
+  html body .side-bar .nav-list .nav-list-item > a.nav-list-link:link,
+  html body .side-bar .nav-list .nav-list-item > a.nav-list-link:visited,
+  html body .side-bar .nav-list .nav-list-item > a.nav-list-link:hover,
+  html body .side-bar .nav-list .nav-list-item > a.nav-list-link:focus,
+  html body .side-bar .nav-list .nav-list-item > a.nav-list-link.active,
+  html body .side-bar nav .nav-list-link {
+    font-family: inherit !important;
     font-size: .95rem !important;
+    font-weight: 400 !important;
     line-height: 1.4 !important;
+    letter-spacing: normal !important;
     padding-top: .45rem !important;
     padding-bottom: .45rem !important;
+    transform: none !important;
   }
 </style>
