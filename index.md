@@ -10,9 +10,9 @@ nav_order: 1
   <div class="bio-profile">
     <img class="bio-photo" src="{{ '/assets/img/yomau.jpeg' | relative_url }}" alt="Fotografía de Mauricio Salas Espinosa">
     <a class="bio-instagram" href="https://www.instagram.com/mausalase11/" target="_blank" rel="noopener noreferrer">📷 Instagram: @mausalase11</a>
-    <div class="bio-image-slots">
-      <div class="bio-image-slot">Espacio para imagen 1</div>
-      <div class="bio-image-slot">Espacio para imagen 2</div>
+    <div class="bio-image-slots" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;width:100%;margin-top:8px;">
+      <div class="bio-image-slot" style="box-sizing:border-box;display:flex;align-items:center;justify-content:center;min-width:0;min-height:135px;aspect-ratio:1/1;padding:10px;border:2px dashed #009FC2;border-radius:12px;background:linear-gradient(145deg,#DDF7FC,#F3FCFE);color:#006C83;text-align:center;font-size:.85rem;font-weight:600;">Espacio para imagen 1</div>
+      <div class="bio-image-slot" style="box-sizing:border-box;display:flex;align-items:center;justify-content:center;min-width:0;min-height:135px;aspect-ratio:1/1;padding:10px;border:2px dashed #009FC2;border-radius:12px;background:linear-gradient(145deg,#DDF7FC,#F3FCFE);color:#006C83;text-align:center;font-size:.85rem;font-weight:600;">Espacio para imagen 2</div>
     </div>
   </div>
   <div class="bio-text">
