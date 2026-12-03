@@ -5,14 +5,6 @@
   --ibero-cyan-pale: #F3FCFE;
 }
 
-/* Remove any theme-generated logo container so it cannot duplicate the mark. */
-.side-bar .site-title .site-logo,
-.side-bar .site-title img,
-.side-bar .site-header .site-logo {
-  display: none !important;
-  background-image: none !important;
-}
-
 /* Sidebar and header */
 .side-bar,
 .side-bar .site-header {
@@ -28,14 +20,6 @@
   font-size: 1.2rem;
   line-height: 1.2;
   white-space: nowrap;
-}
-.side-bar .site-title::before {
-  content: "" !important;
-  display: block !important;
-  flex: 0 0 58px !important;
-  width: 58px !important;
-  height: 40px !important;
-  background: url("/documentacion-Mau-salas/assets/img/logotipo.png") center / contain no-repeat !important;
 }
 .side-bar .site-button,
 .side-bar .site-button .icon {
@@ -53,6 +37,7 @@ a:hover { color: #00596D; }
 
 /* Navigation */
 .side-bar .nav-list-link,
+.side-bar .nav-list .nav-list-item .nav-list-link,
 .side-bar .nav-list-link:visited,
 .side-bar .site-footer,
 .side-bar .site-footer a {
@@ -60,11 +45,21 @@ a:hover { color: #00596D; }
 }
 
 /* Make the sidebar navigation easier to read. */
-.side-bar .nav-list-link {
-  font-size: 1.08rem !important;
-  line-height: 1.45 !important;
-  padding-top: .55rem !important;
-  padding-bottom: .55rem !important;
+.side-bar .nav-list-link,
+.side-bar .nav-list .nav-list-item .nav-list-link {
+  font-size: 1.2rem !important;
+  line-height: 1.5 !important;
+  padding-top: .65rem !important;
+  padding-bottom: .65rem !important;
+}
+.side-bar .site-title .site-logo,
+.side-bar .site-title img {
+  display: block !important;
+  max-width: 180px !important;
+  max-height: 64px !important;
+  width: auto !important;
+  height: auto !important;
+  object-fit: contain !important;
 }
 .side-bar .nav-list-link:hover,
 .side-bar .nav-list-link.active {
