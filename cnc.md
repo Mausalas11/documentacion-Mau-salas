@@ -43,13 +43,13 @@ El uso de modelos y archivos **STL** ayuda a visualizar soportes, perforaciones,
 ![Proceso de impresión]()
 ## 3D
 <figure class="cnc-photo">
-<img src="{{ 'assets/img/CNC/CNC(17).jpeg.jpeg' | relative_url }}" alt="Modelado" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<img src="https://theyefer.github.io/yefer-ibero-web/assets/img/CNC/CNC(17).jpeg" alt="Modelado" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
 </figure>
 <figure class="cnc-photo">
-<img src="{{ 'assets/img/CNC/CNC(16).jpeg' | relative_url }}" alt="Modelado" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<img src="https://theyefer.github.io/yefer-ibero-web/assets/img/CNC/CNC(16).jpeg" alt="Modelado" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
 </figure>
 <figure class="cnc-photo">
-<img src="{{ 'assets/img/CNC/CNC(15).jpeg).jpeg' | relative_url }}" alt="Modelado" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<img src="https://theyefer.github.io/yefer-ibero-web/assets/img/CNC/CNC(15).jpeg" alt="Modelado" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
 <figcaption>Proceso y diseño.</figcaption>
 </figure>
 
@@ -70,7 +70,7 @@ Esta lista describe el **sistema planeado**. Las fotografías disponibles docume
 Los perfiles deben cortarse y ajustarse antes del ensamble. La precisión de las longitudes y la calidad de las uniones influyen en la alineación del bastidor y en el recorrido de sus carros.
 
 <figure class="cnc-photo">
-<img src="{{ 'assets/img/CNC/CNC(5).jpeg' | relative_url }}" alt="Persona trabajando en el corte de un perfil de aluminio en el taller" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<img src="https://theyefer.github.io/yefer-ibero-web/assets/img/CNC/CNC(5).jpeg" alt="Persona trabajando en el corte de un perfil de aluminio en el taller" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
 <figcaption>Preparación de un perfil de aluminio durante la fabricación de la estructura.</figcaption>
 </figure>
 
@@ -93,7 +93,7 @@ Es importante distinguir ambos conceptos: **las guías** restringen la trayector
 La estructura utiliza perfiles de aluminio, con un diseño modular que facilita desmontar componentes y corregir su posición. La base debe mantener la geometría del conjunto para evitar esfuerzos indebidos sobre los carros y mecanismos de avance.
 
 <figure class="cnc-photo">
-<img src="{{ 'assets/img/CNC/CNC.jpeg' | relative_url }}" alt="Persona trabajando en el corte de un perfil de aluminio en el taller" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<img src="https://theyefer.github.io/yefer-ibero-web/assets/img/CNC/CNC.jpeg" alt="Persona trabajando en el corte de un perfil de aluminio en el taller" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
 </figure>
 
 ### Soportes y rodamientos
@@ -103,7 +103,7 @@ Los rodamientos y soportes fijan la posición de las piezas giratorias. Su aline
 
 
 <figure class="cnc-photo">
-<img src="{{ 'assets/img/CNC/CNC(2).jpeg' | relative_url }}" alt="Persona trabajando en el corte de un perfil de aluminio en el taller" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<img src="https://theyefer.github.io/yefer-ibero-web/assets/img/CNC/CNC(2).jpeg" alt="Persona trabajando en el corte de un perfil de aluminio en el taller" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
 </figure>
 
 # Conjunto de sujeción y apoyo mecánico instalado sobre un perfil estructural.
@@ -115,7 +115,7 @@ El conjunto de ruedas permite guiar el carro sobre un perfil. Se deberán compro
 
 
 <figure class="cnc-photo">
-<img src="{{ 'assets/img/CNC/CNC(10).jpeg' | relative_url }}" alt="Persona trabajando en el corte de un perfil de aluminio en el taller" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<img src="https://theyefer.github.io/yefer-ibero-web/assets/img/CNC/CNC(10).jpeg" alt="Persona trabajando en el corte de un perfil de aluminio en el taller" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
 </figure>
 
 # Detalle del sistema de ruedas y de la pieza de soporte del carro móvil.
@@ -128,7 +128,7 @@ Para integrar los mecanismos se necesitan soportes y adaptadores diseñados seg�
 La imagen muestra la preparación de un archivo en una impresora **Creality**. Documenta el proceso de fabricación digital, no necesariamente la finalización exitosa de esa impresión.
 
 <figure class="cnc-photo">
-<img src="{{ 'assets/img/CNC/CNC(14).jpeg' | relative_url }}" alt="Persona trabajando en el corte de un perfil de aluminio en el taller" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<img src="https://theyefer.github.io/yefer-ibero-web/assets/img/CNC/CNC(14).jpeg" alt="Persona trabajando en el corte de un perfil de aluminio en el taller" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
 </figure>
 
 # Archivo de una pieza mecánica preparado en la impresora 3D.
@@ -156,7 +156,7 @@ La siguiente imagen muestra un modelo tridimensional adicional compartido para l
 La siguiente imagen presenta el estado de uno de los montajes realizados: perfiles verticales, travesaño, ruedas de guiado y un motor paso a paso. La integración definitiva del lápiz 3D y la conexión del sistema de control permanecen por documentar.
 
 <figure class="cnc-photo">
-<img src="{{ 'assets/img/CNC/CNC(2).jpeg' | relative_url }}" alt="Estructura CNC con motor paso a paso y carro superior de ruedas" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
+<img src="https://theyefer.github.io/yefer-ibero-web/assets/img/CNC/CNC(2).jpeg" alt="Estructura CNC con motor paso a paso y carro superior de ruedas" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('missing');this.remove()">
 <div class="placeholder"><strong>Fotografía pendiente de subir</strong><span>cnc-07-ensamble-actual.jpg</span></div>
 <figcaption>Vista del ensamble mecánico en una de sus etapas más avanzadas.</figcaption>
 </figure>
