@@ -154,18 +154,18 @@ La imagen muestra un modelo del casco visto desde la mitad de la cara y cabeza y
 
 **Lo que aporta este método:** permite obtener con rapidez una propuesta tridimensional que después puede revisarse, ajustarse y prepararse para fabricación. Sin embargo, generar una figura no garantiza automáticamente que tenga tolerancias adecuadas, articulaciones funcionales o una geometría lista para imprimir.
 
-En este caso, las imágenes compartidas documentan **el modelo digital del gólem**. No hay una fotografía de una impresión física del gólem, de modo que no lo presento como una pieza ya fabricada.
+En este caso, las imágenes compartidas documentan **el modelo digital del casco de Halo**. No hay una fotografía de una impresión física del casco, de modo que no lo presento como una pieza ya fabricada.
 
 ## 3. Comparación — IA frente al diseño realizado por mí
 
-| Aspecto | Abeja: diseño propio | Gólem: modelo con IA |
+| Aspecto | Mano robótica: diseño propio | Casco Halo: modelo con IA |
 |:--|:--|:--|
 | **Autoría del modelado** | Yo construí el modelo en CAD | La IA generó el modelo base |
-| **Punto de partida** | Decisiones manuales sobre formas y componentes | Resultado generado a partir de la herramienta de IA |
+| **Punto de partida** | Decisiones manuales sobre formas, componentes y piezas articuladas | Resultado generado a partir de la herramienta de IA |
 | **Control geométrico** | Puedo intervenir directamente en medidas y ensambles | Debo inspeccionar y, si hace falta, corregir el resultado |
-| **Articulaciones** | Hay evidencia de alas y uniones modeladas | No se ha documentado un mecanismo articulado |
-| **Verificación** | CAD, visor STL e impresión física | Imagen del modelo STL |
-| **Resultado documentado** | Diseño e impresión de la abeja | Diseño digital del gólem |
+| **Articulaciones** | Creación de cadenas y uniones modeladas para lograr la articulación del modelado | No se ha documentado un mecanismo articulado |
+| **Verificación** | TinkerCAD, visor STL e impresión física | Imagen del modelo STL |
+| **Resultado documentado** | Diseño e impresión de la mano robótica | Diseño digital del casco de Halo |
 
 ### Lo que aprendí de ambos procesos
 
@@ -177,7 +177,7 @@ Por eso, la IA puede ser una **herramienta de apoyo al diseño**, pero no reempl
 
 ## 4. Conclusión
 
-La práctica permitió comparar dos maneras de desarrollar una figura 3D. En la **abeja**, el mayor aprendizaje estuvo en el modelado propio, la organización del ensamble y el paso del archivo digital a una pieza física. En el **gólem**, la experiencia consistió en utilizar IA para obtener un modelo tridimensional y reconocer la necesidad de evaluar su geometría antes de fabricar.
+La práctica permitió comparar dos maneras de desarrollar una figura 3D. En la **mano robótica**, el mayor aprendizaje estuvo en el modelado propio, la organización del ensamble y el paso del archivo digital a una pieza física. En el **casco de Halo**, la experiencia consistió en utilizar IA para obtener un modelo tridimensional y reconocer la necesidad de evaluar su geometría antes de fabricar.
 
 Ambos enfoques pueden complementarse: la IA ayuda a explorar formas o acelerar propuestas, mientras que el diseño manual permite ajustar con precisión las piezas cuando se requiere un montaje funcional.
 
