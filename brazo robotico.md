@@ -9,7 +9,7 @@ permalink: /06-brazo/
 
 ## Introducción
 
-En este proyecto se diseñó y construyó un *brazo robótico de cuatro grados de movimiento* fabricado principalmente con piezas de MDF y controlado con un Arduino Uno. El objetivo fue lograr un sistema capaz de girar la base, modificar la altura del brazo, mover la sección superior hacia adelante o hacia atrás y abrir o cerrar la pinza.
+En este proyecto junto a mi compañero **Leonardo García Contreras** diseñamos y construimos un *brazo robótico de cuatro grados de movimiento* fabricado principalmente con piezas de MDF y controlado con un Arduino Uno. El objetivo fue lograr un sistema capaz de girar la base, modificar la altura del brazo, mover la sección superior hacia adelante o hacia atrás y abrir o cerrar la pinza.
 
 Cada movimiento se controla manualmente mediante un potenciómetro independiente. Esto permite mover el brazo de forma intuitiva y observar de manera directa la relación entre una entrada analógica y el movimiento de un actuador.
 
