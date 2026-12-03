@@ -112,7 +112,7 @@ Se usaron los softwares correspondientes para cada impresora para dar los últim
     <figcaption>Video del proceso de impresión Bmabu Lab</figcaption>
   </figure>
   <figure class="print3d-media print3d-slot">
-    <div class="print3d-upload-slot print3d-video-slot"><span class="print3d-slot-icon">▶</span><strong>Espacio para video 2</strong><small>Agrega aquí el archivo MP4 del proceso.</small></div>
+    <div class="print3d-upload-slot print3d-video-slot"><span class="print3d-slot-icon">▶</span><strong>/assets/img/impresion creality.mp4</strong><small>/assets/img/impresion creality.mp4</small></div>
     <figcaption>Video del proceso de impresión 3D Creality</figcaption>
   </figure>
 </div>
