@@ -8,9 +8,7 @@ nav_order: 1
 
 <div class="bio-layout">
   <div class="bio-profile">
-    <div class="bio-photo-placeholder">
-      <span>📷<br>(assets/img/yomau.jpeg)</span>
-    </div>
+    <img class="bio-photo" src="{{ '/assets/img/yomau.jpeg' | relative_url }}" alt="Fotografía de Mauricio Salas Espinosa">
     <a class="bio-instagram" href="https://www.instagram.com/mausalase11/" target="_blank" rel="noopener noreferrer">📷 Instagram: @mausalase11</a>
   </div>
   <div class="bio-text">
