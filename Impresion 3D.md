@@ -138,25 +138,19 @@ La imagen muestra un modelo del casco visto desde la mitad de la cara y cabeza y
 #### Evidencia adicional del casco
 
 <div class="print3d-grid print3d-extra-grid">
-  <div class="print3d-slot">
-    <div class="print3d-upload-slot print3d-video-slot">
-      <span class="print3d-slot-icon">▶</span>
-      <strong>assets/img/impresion creality halo.mp4</strong>
-      <small>assets/img/impresion creality halo.mp4</small>
-    </div>
-    <p class="print3d-media print3d-slot-caption">Impresion del casco de Halo.</p>
-  </div>
-  <div class="print3d-slot">
-    <div class="print3d-upload-slot">
-      <span class="print3d-slot-icon">+</span>
-      <strong>assets/img/resultado casco.jpeg</strong>
-      <small>assets/img/resultado casco.jpeg</small>
-    </div>
-    <p class="print3d-media print3d-slot-caption">Fotografía del casco de Halo.</p>
-  </div>
-</div>
-
-**Lo que aporta este método:** permite obtener con rapidez una propuesta tridimensional que después puede revisarse, ajustarse y prepararse para fabricación. Sin embargo, generar una figura no garantiza automáticamente que tenga tolerancias adecuadas, articulaciones funcionales o una geometría lista para imprimir.
+  <figure class="print3d-media print3d-video">
+    <video controls playsinline preload="metadata">
+      <source src="{{ '/assets/img/impresion creality halo.mp4' | relative_url }}" type="video/mp4">
+      Tu navegador no puede reproducir este video.
+    </video>
+    <figcaption>Video del proceso de impresión del casco de Halo.</figcaption>
+  </figure>
+  <figure class="print3d-media">
+    <img loading="lazy" decoding="async" src="{{ '/assets/img/resultado casco.jpeg' | relative_url }}" alt="Resultado físico del casco de Halo" onerror="this.closest('figure').classList.add('print3d-unavailable');this.remove()">
+    <div class="print3d-missing">No se pudo cargar la fotografía: <code>assets/img/resultado casco.jpeg</code></div>
+    <figcaption>Fotografía del resultado del casco de Halo.</figcaption>
+  </figure>
+</div>**Lo que aporta este método:** permite obtener con rapidez una propuesta tridimensional que después puede revisarse, ajustarse y prepararse para fabricación. Sin embargo, generar una figura no garantiza automáticamente que tenga tolerancias adecuadas, articulaciones funcionales o una geometría lista para imprimir.
 
 En este caso, las imágenes compartidas documentan **el modelo digital del gólem**. No hay una fotografía de una impresión física del gólem, de modo que no lo presento como una pieza ya fabricada.
 
