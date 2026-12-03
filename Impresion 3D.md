@@ -63,7 +63,7 @@ Después del modelado, el archivo se visualizó en un visor de modelos STL. Esta
     <source src="{{ '/assets/img/vid mano diseño.mp4' | relative_url }}" type="video/mp4">
     Tu navegador no puede reproducir este video.
   </video>
-  <figcaption>Grabación del modelo de la abeja en el programa CAD. El video se visualizará al subir el archivo MP4.</figcaption>
+  <figcaption>Grabación del modelo de la mano robotica en el programa TinkerCAD. El video se visualizará al subir el archivo MP4.</figcaption>
 </figure>
 
 ### 1.5 Impresión 3D y resultado físico
