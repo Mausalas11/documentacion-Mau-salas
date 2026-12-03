@@ -669,7 +669,7 @@ void loop()
 }
 ```
 ## 17 Inicio Servo
-![17](assets/img/Tarea_1/extra/17.jpg)
+Link del video: [Práctica_17](https://www.youtube.com/@swankieryew1196)
 
 Este programa hacía que, al conectar un servomotor al arduino, hacía que este tomara el valor inicial de 0° sin importar su posición.
 
@@ -695,7 +695,7 @@ void loop()
 }
 ```
 ## 18 Posiciones Servo
-Link del video: [Práctica_18](https://youtube.com/shorts/r4xbcZfGzGU?feature=share)
+Link del video: [Práctica_18](https://www.youtube.com/@swankieryew1196)
 
 Con este código, se creó una secuencia de posiciones en las que el servomotor se colocaba cada segundo. Dicha secuencia se repite indefinidamente.
 
@@ -733,7 +733,7 @@ void loop()
 }
 ```
 ## 19 Un servomotor con potenciómetro
-Link del video: [Práctica_19](https://youtube.com/shorts/Fi9dAzrovCQ?feature=share)
+Link del video: [Práctica_19](https://www.youtube.com/@swankieryew1196)
 
 Se diseñó un circuito que, dependiendo la corriente que permitiera pasar el potenciómetro, el servo tomaría valores de 0 a 180 grados. En el código se define una normalización de valores que se leen en la librería del servo de 0 a 5V.
 
@@ -769,7 +769,7 @@ void loop()
 
 ```
 ## 20 Dos servomotores con dos potenciómetros
-Link del video: [Práctica_21](https://youtu.be/ZUcOmecNfMw)
+Link del video: [Práctica_21]([https://www.youtube.com/@swankieryew1196)
 
 Aquí, similar que en la práctica 19 se controlan dos servomotores utilizando un potenciómetro para cada uno.
 
