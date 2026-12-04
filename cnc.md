@@ -235,7 +235,7 @@ A continuación se presenta el video del resultado final del proyecto CNC.
 
 <div class="cnc-video">
   <video controls playsinline preload="metadata">
-    <source src="{{ '/assets/videos/resultado-final-cnc.mp4' | relative_url }}" type="video/mp4">
+    <source src="{{ '/assets/videos/438b8afd-4968-435a-89be-f6b2ffc48569.mov' | relative_url }}" type="video/mp4">
     Tu navegador no puede reproducir este video.
   </video>
 </div>
